@@ -5,6 +5,13 @@ $('pairs').innerHTML=pairs.map(([a,b])=>{
  const times=[a,b].map(row=>'<button class="text-btn" data-proof="'+row.id+'" aria-label="'+row.track+' stop '+row.stop+' at '+sec(row.value)+' seconds">'+sec(row.value)+'</button>').join(' → ')
  return '<div><strong>'+a.track+'</strong><span>'+times+'</span><b class="'+cls(gap)+'">'+sign(gap)+' s</b></div>'
 }).join('')
+// Restrict this comparison to races with field times in BOTH windows.
+const completePairs=pairs.filter(([a,b])=>a.gap!==null&&b.gap!==null&&b.id!=='r4-16-2')
+$('relative').innerHTML=completePairs.map(([a,b])=>{
+ const change=Math.round((b.gap-a.gap)*100)/100
+ const gaps=[a,b].map(row=>'<button class="text-btn" data-proof="'+row.id+'" aria-label="'+row.track+' stop '+row.stop+', '+sec(row.gap)+' seconds slower than the field median">'+sign(row.gap)+'</button>').join(' → ')
+ return '<div><strong>'+a.track+'</strong><span>'+gaps+'</span><b class="'+cls(change)+'">'+sign(change)+' s</b></div>'
+}).join('')
 for(const t of tracks)$('choose-track').add(new Option(t,t))
 function carName(x){return x.car==='16'?'Glock':'Dörr'}
 function gapBar(g){
@@ -23,8 +30,8 @@ function drawLog(){
  if(n){
   const mid=(deltas[Math.floor((n-1)/2)]+deltas[Math.floor(n/2)])/200
   const rounded=Math.round(Math.abs(mid)*10+1e-8)/10*Math.sign(mid)
-  $('selection').innerHTML=`<span><b>${n}</b> matched</span><span><b>${deltas.filter(x=>x>0).length}</b> longer</span><span><b>${deltas.filter(x=>x<0).length}</b> quicker</span><span><b>${deltas.filter(x=>x===0).length}</b> equal</span><span>Median gap <b>${sign(rounded)} s</b></span>`
- }else $('selection').textContent='No same-window comparisons for this selection.'
+  $('selection').innerHTML=`<span><b>${n}</b> compared</span><span><b>${deltas.filter(x=>x>0).length}</b> longer</span><span><b>${deltas.filter(x=>x<0).length}</b> quicker</span><span><b>${deltas.filter(x=>x===0).length}</b> equal</span><span>Middle difference <b>${sign(rounded)} s</b></span>`
+ }else $('selection').textContent='No field times for the same pit window in this selection.'
  if(car||circuit||$('matched').checked){
   const reset=document.createElement('button')
   reset.textContent='Reset filters'
@@ -43,7 +50,7 @@ function drawLog(){
    <td class="extra">${has?sec(x.median)+' s':'—'}</td>
    <td class="${has?cls(x.gap):''}">${has?sign(x.gap)+' s':'<span class="none">—</span>'}</td>
    <td class="extra">${gapBar(x.gap)}</td><td>${scene}</td></tr>`
- }).join('')||'<tr><td colspan="8" class="empty">No readings for this selection. Try another circuit or include unmatched stops.</td></tr>'
+ }).join('')||'<tr><td colspan="8" class="empty">No readings for this selection. Try another circuit or include stops without a comparison.</td></tr>'
  $('row-count').textContent=`${shown.length} OF ${list.length} ENTRIES`
  $('more').style.display=list.length<=8?'none':'inline-block'
  $('more').textContent=allRows?'Show first 8':`Show all ${list.length} entries`
@@ -64,7 +71,7 @@ function openProof(id){
  const estimate=x.kind==='estimate'
  $('dialog-title').textContent=`${x.track} · R${x.race} · #${x.car} ${carName(x)}${x.stop!=='X'?' · Stop '+x.stop:' · Context'}`
  let explain='No comparable field table was retained for this window. This entry is excluded from the gap statistics.'
- if(g)explain=`The two frames show the car’s reading and the other cars in the same window. Select either image for full resolution.`
+ if(g)explain=`The Dörr car took ${sec(x.value)} s. The median for the other ${x.count} cars was ${sec(x.median)} s. The difference was ${sec(x.value)} − ${sec(x.median)} = ${sign(x.gap)} s. Select a picture for full resolution.`
  if(x.id==='r4-16-2')explain+=' The team reported a gun change. The failure itself is off camera.'
  if(x.id==='r4-25-1')explain+=' Dörr reported a sticking right-rear nut. The camera cuts away before departure.'
  if(x.id==='r12-25-1')explain+=' The live DRR clock shows 8.9 s. The later field graphic has no usable #25 time, so only the other cars are taken from it.'
@@ -75,7 +82,7 @@ function openProof(id){
  if(estimate)explain='About 8.4 s elapsed from apparent standstill to visible movement. The DRR clock continued to run after departure. The frame below shows the car leaving. This row is excluded from all comparisons.'
  const ref={'r4-16-2':'gun','r4-25-1':'nut','r12-25-1':'wheel','r3-16-X':'puncture','r5-16-X':'retirement','r1-16-1':'spinning'}[id]
  const stat=(l,v)=>`<span>${l} <b>${v}</b></span>`
- const summary=stat(estimate?'Video estimate':'TV reading',sec(x.value)+' s')+(g?stat('Others',x.count)+stat('Median',sec(x.median)+' s')+stat('Gap',sign(x.gap)+' s'):'')
+ const summary=stat(estimate?'Video estimate':'TV reading',sec(x.value)+' s')+(g?stat('Other cars',x.count)+stat('Their median',sec(x.median)+' s')+stat('Difference',sign(x.gap)+' s'):'')
  const contacts=x.clips.map(i=>linked(i,notes[i].short)).join('')+(ref?credit(ref):'')
  const stack=proofImage(x.img,estimate?'Departure frame':'Car clock · '+(x.car==='16'?'GLO':'DRR'),x.url,x.at)+(g?proofImage(g.img,'Field graphic',g.url,g.at):'')
  const crop=`<div class="enlarged" aria-label="Enlargement of the timing row"><img src="${x.img}" style="top:${(20-x.y)/40*100}%" alt="Enlarged ${carName(x)} timing row"></div>`

@@ -6,7 +6,10 @@ from decimal import Decimal as D
 from PIL import Image
 def rows(p):
  with open(p,encoding='utf-8-sig',newline='') as f:return list(csv.DictReader(f))
-files=[Path(p) for p in ['index.html','Pit-stop-debrief.mp4','clip-index.csv','review-cues.csv','stop-times.csv','field-times.csv','broadcasts.csv']]
+files=[Path(p) for p in ['index.html','Pit-stop-debrief.mp4','clip-index.csv','review-cues.csv','stop-times.csv','field-times.csv','broadcasts.csv','practice-log.csv']]
+practice=rows('practice-log.csv')
+assert len(practice)==40 and len({(r['car'],r['pair'],r['stop']) for r in practice})==40
+assert all(r['first_movement_s']=='' and r['release_call_s']=='' for r in practice)
 files+=sorted(Path('clips').glob('*.mp4'))+sorted(Path('timing').glob('*.jpg'))+sorted(Path('stills').glob('*.jpg'))
 assert len(set(files))==len(files)
 assert len(rows('broadcasts.csv'))==16
