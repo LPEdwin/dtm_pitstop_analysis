@@ -56,16 +56,6 @@ for num,c,s,val,sec in read('times'):
  times.append(row)
  tv_csv.append(dict(round=(n+1)//2,circuit=track(n),race=race(n),car=c,driver='Timo Glock' if c=='16' else 'Ben Dörr',stop=s if s!='X' else '',basis={'context':'separate context','estimate':'video estimate only','tv':'TV graphic'}[kind],duration_s=x,other_cars_n=count,median_others_s=m,delta_to_median_s=gap,broadcast_at=clock(t),source=watch(n,t),proof=img,field_proof=calc and calc['img'],clip=' | '.join('clips/'+i+'.mp4' for i in files)))
 table('stop-times',tv_csv)
-# Empty practice template. Times are seconds relative to standstill on each run.
-marks=['rear_crew_ready','rear_tyre_clear','rear_wheel_off','rear_gun_clear',
-       'rear_confirmed','first_front_contact','front_confirmed']
-columns=[side+'_'+mark+'_s' for side in ['left','right'] for mark in marks]
-columns+=['drop_s','lane_clear_s','release_call_s','first_movement_s',
-          'confirmation_missing','rechecks','traffic_hold','equipment_fault','notes']
-practice=[dict(car=car,pair=pair,stop=stop,trial='Baseline',crew='',setup='',
-               **dict.fromkeys(columns,'')) for car in ('16','25')
-          for pair in range(1,11) for stop in (1,2)]
-if not Path('practice-log.csv').exists():table('practice-log',practice)
 sources=[];inventory=[]
 raw=Path('work/streams.txt').read_text(encoding='utf-8-sig').splitlines()
 for n,k in enumerate(ids,1):
@@ -87,11 +77,6 @@ assert len(clips)==14 and len(bytime)==13
 gl={r['n']:r['value'] for r in times if r['race']==2 and r['car']=='16' and r['stop']=='1'}
 diff={r['n']:round(r['value']-gl[r['n']],1) for r in times if r['car']=='16' and r['stop']=='2' and r['n'] in gl}
 assert len(diff)==7 and median(diff.values())==1.9 and sum(t>0 for t in diff.values())==6 and sum(t>0 for i,t in diff.items() if i!=4)==5
-by_window={(r['n'],r['stop']):r['gap'] for r in times if r['car']=='16' and r['gap'] is not None}
-changes={n:round(by_window[n,'2']-by_window[n,'1'],2) for n in diff
-         if (n,'1') in by_window and (n,'2') in by_window}
-assert changes=={2:1.9,4:12.8,6:1.9,16:0.5}
-assert sorted(base)[11:13]==[.5,.55]
 for c in clips:
  c['timing']=next(r['id'] for r in times if (r['n'],r['car'],r['stop'])==(c['n'],c['car'],c['stop']))
 brief=dict(id='debrief',track='Season debrief',race='',stop='',car='',poster=media('stills/debrief.jpg'),src=media('Pit-stop-debrief.mp4'),duration=120)
@@ -112,8 +97,6 @@ for c in data['clips']:
   cue_rows.append(dict(file=c['src'],mark=k,label=mark,clip_seconds=stamp,clip_time=hhmmss(stamp),broadcast_time=hhmmss(source_time) if source_time is not None else '',broadcast_url=watch(c['n'],source_time) if source_time is not None else '',car=c['car'],circuit=c['track'],race=c['race'],stop=c['stop'],view=notes[key]['tag']))
 table('review-cues',cue_rows)
 print(len(cue_rows),'cues')
-styles='\n'.join(load(p) for p in ['review.css','mobile.css','findings.css'])
-scripts='\n'.join(load(p) for p in ['review.js','timing.js','findings.js'])
-output=load('report.html').replace('/*STYLE*/',styles).replace('/*DATA*/',json.dumps(data,ensure_ascii=False,separators=(',',':'))).replace('/*NOTES*/',load('notes.js')).replace('/*APP*/',scripts)
+output=load('report.html').replace('/*STYLE*/',load('review.css')+'\n'+load('mobile.css')).replace('/*DATA*/',json.dumps(data,ensure_ascii=False,separators=(',',':'))).replace('/*NOTES*/',load('notes.js')).replace('/*APP*/',load('review.js')+'\n'+load('timing.js'))
 Path('index.html').write_text(output,encoding='utf-8')
 print(f'{len(output)} chars • {len(times)} records • {len(gaps)} matched • {len(clips)} cuts • {len(fields)} tables')

@@ -460,257 +460,6 @@ body:has(dialog[open]){overflow:hidden}
  td,th{padding:4px 6px}
  .panel{border:0}
 }
-
-/* The document reads in a single column. Prose has a shorter line length than tables and film. */
-.wrap{width:min(92%,920px)}
-html{scroll-behavior:auto}
-.hero,.blockhead,.under,.under.split,.studio,.os-switch,.method,.proofs,.proof-tail,.data-links,.sources,#cues{display:block}
-.hero{padding:42px 0 24px}
-.hero h1{font-size:clamp(39px,5.6vw,58px);letter-spacing:-.045em;line-height:1.1}
-.hero .byline{font-size:17px;color:var(--muted);margin:9px 0 34px}
-.hero h2{font-size:clamp(23px,3vw,27px);margin-bottom:13px}
-.hero p:not([class]),.assessment p:not(.eyebrow),.support p,.calculation,.blockhead p,.os-switch p,.method p,.under p{font-size:18px;line-height:1.62;max-width:76ch;text-wrap:pretty}
-.hero p:not([class]){margin:0 0 13px}
-.briefing{display:inline-flex;gap:8px;align-items:center;color:var(--orange);font-weight:600;margin-top:4px;padding:7px 0;text-align:left}
-.directory{padding:15px 0;border-top:1px solid var(--line);font-size:16px}
-.directory summary,.diagnostic summary{cursor:pointer;color:var(--soft);font-weight:600;line-height:1.5}
-.directory summary:hover,.diagnostic summary:hover{color:var(--orange)}
-.directory ol{margin:12px 0 4px;padding-left:23px}
-.directory li{color:var(--muted)}
-.directory a{display:block;padding:6px 0;color:var(--soft)}
-.directory a:hover{color:var(--orange)}
-.finding{border-top:1px solid var(--line);padding:40px 0 44px}
-.finding h2,.blockhead h2{font-size:clamp(28px,3.8vw,36px);line-height:1.15;letter-spacing:-.035em;max-width:40ch;text-wrap:balance}
-.finding h3{margin:24px 0 7px;font-size:21px;letter-spacing:-.018em;line-height:1.25}
-.finding .assessment h3:nth-of-type(2){color:var(--teal)}
-.assessment .criterion{margin-top:10px}
-.support{margin-top:24px}
-.support h4,.method h4{font-size:18px;line-height:1.32;letter-spacing:-.015em;margin:19px 0 7px}
-.support p+p,.support div+p,.method p,.blockhead p,.under p+p{margin-top:12px}
-.calculation{color:var(--soft);padding-left:25px;margin:9px 0 15px}
-.calculation li{margin-top:9px;padding-left:4px}
-.calculation li::marker{font-weight:600;color:var(--fg)}
-.calculation strong{color:var(--fg)}
-.support .source-links,.under .source-links,#player-links,#proof-body .source-links{display:flex;flex-direction:column;align-items:flex-start;gap:0;margin-top:12px;font-size:15px}
-.source-links a,.source-links button{padding:6px 0}
-.support .source-links a[target]{color:var(--soft);font-weight:450}
-.poster{display:block;width:min(100%,680px);border-radius:5px;overflow:hidden;position:relative;text-align:left;background:#050505;color:white;margin-top:17px}
-.poster img{width:100%;aspect-ratio:16/9;object-fit:contain;display:block}
-.poster span{position:absolute;inset:auto 0 0;display:flex;align-items:center;gap:10px;color:white;font-size:16px;font-weight:600;background:linear-gradient(transparent,#030507ed);padding:35px 14px 13px}
-.poster svg{background:var(--orange);color:#141414;border-radius:50%;width:34px;height:34px;padding:8px}
-.poster:hover svg{background:white}
-.poster small{margin-left:auto;font:13px var(--mono)}
-.distribution,.paired{padding:16px 20px;margin-top:18px;border-radius:5px;background:var(--panel);max-width:730px}
-.finding .second-case{margin:32px 0 0}
-.second-case h3{font-size:24px;margin-top:0}
-.diagnostic{border-block:1px solid var(--line);padding:14px 0;margin-top:22px}
-.diagnostic .method{margin:12px 0}
-.method div+div{margin-top:20px}
-.distribution h4{font-size:16px;line-height:1.4;margin:20px 0}
-.distribution p,.key{font-size:13px;color:var(--muted)}
-.match-row{display:flex;align-items:center;gap:14px;margin-bottom:12px;font:15px var(--mono)}
-.match-row>div{flex:1;display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:3px}
-.match-row button,.key span:before{display:block;background:var(--muted);border-radius:2px}
-.match-row button{aspect-ratio:1/1}
-.match-row button:hover{outline:2px solid white;outline-offset:1px}
-.match-row .positive,.key span:first-child:before{background:var(--orange)}
-.match-row .negative,.key span:nth-child(2):before{background:var(--teal)}
-.key,.key span{display:flex;align-items:center;gap:6px}
-.key{gap:20px;margin-top:8px;padding-bottom:16px;border-bottom:1px solid var(--line)}
-.key span:before{content:'';width:10px;height:10px}
-.paired :is(#pairs,#relative){display:block;margin:0}
-.paired :is(#pairs,#relative)>div,.pair-key{display:grid;align-items:center;grid-template-columns:1fr 126px 80px;gap:4px;border-top:1px solid var(--line);font-size:14px;padding:10px 0}
-.paired :is(#pairs,#relative) strong{grid-column:auto;font-weight:550}
-.paired :is(#pairs,#relative) b,.pair-key span:last-child{text-align:right}
-.paired :is(#pairs,#relative) span,.pair-key span:nth-child(2){text-align:center}
-.pair-key{color:var(--muted);font-size:13px;border-top:0}
-#preview{width:min(1060px,94vw)}
-#excerpt{background:black;max-height:calc(90dvh - 150px);aspect-ratio:16/9}
-.preview-foot{display:flex;flex-wrap:wrap;gap:8px 22px;padding:16px 22px;font-size:14px}
-.preview-foot button:last-child{margin-left:auto;color:var(--orange)}
-#slow[aria-pressed=true]{color:var(--teal)}
-#film{margin-top:0}
-
-.distribution h4{margin:0 0 18px;font-size:17px}
-.distribution p,.key{font-size:14px}
-.key{border:0;padding:0}
-.match-row button{aspect-ratio:auto;min-width:0;height:36px}
-.paired :is(#pairs,#relative)>div,.pair-key{grid-template-columns:1fr 146px 96px;font-size:16px}
-.pair-key{color:var(--soft);font-size:14px}
-.paired :is(#pairs,#relative) span,.paired :is(#pairs,#relative) b{font-size:16px}
-/* Keep both synchronised views in the viewport when possible. */
-.comparisons{display:block;background:transparent;max-width:min(100%,600px,54vh)}
-.comparisons>div+div,.comparisons>button+button{margin-top:12px}
-.still-pair button{display:block;width:100%}
-.pair-label{display:flex;padding:7px 12px;font-size:15px}
-.os-switch p{margin:10px 0 0}
-#sync{margin-top:16px;max-width:740px}
-.compare-controls{margin-top:10px;gap:6px;flex-wrap:wrap;padding:9px 10px}
-.under p,.method p{font-size:16px;color:var(--soft)}
-.under .source-links{justify-content:flex-start}
-#film{margin-top:0}
-.studio .player{height:auto}
-.studio .notes{border:0;border-top:1px solid var(--line);padding:20px}
-#view{max-width:75ch;font-size:16px}
-#cues button{font-size:15px;padding:11px 0}
-.rail,.rail.expanded{display:block;overflow:visible}
-.rail:not(.expanded) .tile:nth-child(n+5){display:none}
-.tile{width:100%;border-top:1px solid var(--line);padding:10px 0;display:grid;grid-template-columns:132px minmax(0,1fr);grid-template-rows:1fr 1fr;column-gap:15px;align-items:center}
-.tile .cover{grid-row:span 2;margin-bottom:0}
-.tile strong,.tile small{white-space:normal;overflow:visible}
-.tile strong{align-self:end;font-size:16px}
-.tile small{align-self:start;margin-top:3px;font-size:14px}
-.tile[aria-current=true] strong{color:var(--orange)}
-.tile .length,.tile .badge{font-size:11px}
-#format{display:none}
-.block{padding-top:38px;margin-top:46px}
-.data-links a{margin-top:7px;flex-direction:row;align-items:center}
-dialog,#preview{width:min(940px,94vw)}
-.proofs>div+div,.proof-tail>div+div{margin-top:16px}
-.proofs img{max-width:750px}
-.proofs .caption{padding:7px 0}
-#proof-body .proof-values{display:block}
-.proof-values span{display:block}
-.proof-values b{font-size:16px}
-td,th{padding:12px 8px}
-td:first-child,th:first-child{padding-left:13px}
-td:last-child,th:last-child{padding-right:13px}
-td:nth-child(7),th:nth-child(7){width:15%}
-td:first-child small{display:block;margin-left:0}
-.table-head,.table-caption,.foot-row,.library-foot,.rail-head{align-items:flex-start;flex-direction:column}
-.table-caption label{padding-block:5px}
-.legend{flex-wrap:wrap}
-.legend i:first-of-type{margin-left:0}
-.table-head .row-title,.rail-head .row-title{flex-wrap:wrap}
-@media(max-width:1020px){
- .wrap{width:min(91%,920px)}
- .hero{padding:32px 0 20px}
-}
-@media(max-width:760px){
- .wrap{width:91%}
- .hero .byline{font-size:15px;margin-bottom:26px}
- .hero p:not([class]),.assessment p:not(.eyebrow),.support p,.calculation,.blockhead p,.os-switch p{font-size:17px;line-height:1.55}
- .hero p:not([class]){margin-bottom:14px}
- .finding,.block{padding-top:30px}
- .finding{padding-bottom:30px}
- .finding h3{margin-top:21px;font-size:20px}
- .distribution,.paired{padding:12px}
- .distribution p,.key{font-size:14px}
- .comparisons{max-width:100%}
- .paired :is(#pairs,#relative)>div,.pair-key{grid-template-columns:1fr 108px 70px;font-size:14px}
- .paired :is(#pairs,#relative) span,.paired :is(#pairs,#relative) b{font-size:14px}
- .match-row{gap:8px;font-size:14px;flex-wrap:wrap;margin-bottom:18px}
- .match-row>div{flex:0 0 100%;order:3;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}
- .match-row button{height:40px}
- .paired :is(#pairs,#relative) button,.text-btn{min-height:0}
- .source-links a,.source-links button{padding:9px 0}
- .poster span{font-size:14px;padding:32px 10px 10px;gap:7px}
- .poster small{font-size:11px}
- .poster svg{height:27px;width:27px;padding:6px}
- .preview-foot{font-size:14px;padding:10px 12px;gap:6px 16px}
- .preview-foot button{padding:6px 0}
- .preview-foot button:last-child{margin-left:0}
- #preview .dialog-head h2{font-size:17px}
- .studio .notes{padding:15px}
- .rail-head .controls{width:100%;flex-wrap:wrap}
- .tile{grid-template-columns:106px 1fr;column-gap:10px;grid-template-rows:auto auto}
- .tile strong{font-size:15px}
- .tile small{font-size:13px}
- .badge{top:3px;left:3px}
- .length{right:3px;bottom:3px}
- .tile .badge,.tile .length{font-size:10px}
- .pair-label{font-size:14px;flex-wrap:wrap;gap:4px}
- .jump{margin-left:0}
-}
-@media(max-width:565px){
- .wrap{width:calc(100% - 34px)}
- .paired :is(#pairs,#relative)>div,.pair-key{grid-template-columns:minmax(0,1fr) 100px 62px;font-size:13px}
- .paired :is(#pairs,#relative) span,.paired :is(#pairs,#relative) b{font-size:13px}
- .paired :is(#pairs,#relative) strong{overflow-wrap:anywhere}
- .paired :is(#pairs,#relative) button{padding:6px 0}
- .pair-key{font-size:12px}
- .paired{padding:10px 6px}
- .rates button{min-height:31px}
- .table-caption{gap:5px}
- td,th{padding:11px 3px}
- td:first-child,th:first-child{padding-left:7px}
- td:last-child,th:last-child{padding-right:7px}
- .foot-row{align-items:flex-start}
- .legend{gap:4px}
- .legend span{margin-left:6px}
- .legend i{margin-left:6px}
- .controls .mini{min-height:38px}
- .controls .toggle button,.jump button,.os-switch .toggle button{min-height:36px}
- .os-switch .toggle button{font-size:12px}
- #cues button{font-size:14px}
-}
-@media(max-width:365px){
- .wrap{width:calc(100% - 26px)}
- .paired :is(#pairs,#relative)>div,.pair-key{grid-template-columns:minmax(0,1fr) 88px 54px;font-size:12px}
- .paired :is(#pairs,#relative) span,.paired :is(#pairs,#relative) b{font-size:12px}
- .briefing{font-size:15px}
- .poster small{display:none}
- td,th{padding-inline:2px}
-}
-@media print{
- .briefing,.directory,#sync,#film,.diagnostic,.poster,.support .source-links,.os-switch .toggle{display:none}
- .wrap{width:100%}
- .finding,.block,.hero{padding:16px 0;margin:0}
- .finding h2,.blockhead h2{font-size:19pt;break-after:avoid}
- .hero h1{font-size:28pt}
- .hero p:not([class]),.assessment p:not(.eyebrow),.support p,.calculation,.blockhead p,.os-switch p,.under p,.method p{font-size:11pt}
- .finding h3,.finding h4{break-after:avoid;font-size:13pt}
- .assessment,.paired,.distribution,.still-pair button{break-inside:avoid}
- .still-pair{display:block;max-width:400px}
- .match-row button,.key span:before{print-color-adjust:exact}
- .data-links,.sources,.table-caption{display:none}
-}
-
-/* The briefing, findings, practice plan and supporting material share one reading order. */
-.hero h2:not(:first-of-type){margin-top:27px}
-.hero .scope,.caption-note{max-width:80ch;font-size:16px;line-height:1.55;color:var(--muted);margin:14px 0}
-.hero .scope{border-left:2px solid var(--line);padding-left:14px}
-.finding .source-links,.observations .source-links{margin-top:12px;display:grid;grid-template-columns:1fr;justify-items:start;gap:0;font-size:15px}
-.finding .source-links a[target],.observations .source-links a[target]{color:var(--soft);font-weight:450}
-.plan,.observations{margin-top:0;padding:40px 0}
-.plan h2,.observations h2{font-size:clamp(28px,3.8vw,36px);line-height:1.16;max-width:40ch;text-wrap:balance}
-.plan h3,.observations h3,.related-case h3{margin:26px 0 8px;line-height:1.25;font-size:22px;text-wrap:balance}
-.plan p:not(.eyebrow),.steps,.related-case p,.observations p:not(.caption-note,.eyebrow){font-size:18px;line-height:1.62;max-width:76ch;text-wrap:pretty;color:var(--soft)}
-.plan p:not(.eyebrow),.steps li,.related-case p+p,.assessment p+p,.observations h2+p{margin-top:12px}
-.plan p a,.observations a,.support p a,.assessment p a{color:var(--orange)}
-.steps{padding-left:22px;margin-top:8px}
-.steps li{padding-left:5px}
-.steps li::marker{font:600 16px var(--mono);color:var(--muted)}
-.steps strong{color:var(--fg)}
-.plan .decision{border-left:3px solid var(--teal);padding-left:16px;margin-top:19px}
-.support .paired{margin-top:14px}
-#relative{margin:0}
-#relative>div{display:grid;align-items:center;border-top:1px solid var(--line);gap:4px;padding:10px 0}
-#relative span,#relative b{font-family:var(--mono);white-space:nowrap}
-#relative button{color:var(--soft);text-decoration-color:var(--muted)}
-#relative button:hover{color:var(--orange)}
-.observations .second-case{margin:36px 0 0;padding-top:30px;border-top:1px solid var(--line)}
-.observations .second-case h3{margin-top:6px}
-.observations .second-case .poster{margin-bottom:20px}
-#film{margin-top:0}
-@media(max-width:760px){
- .plan,.observations{padding:29px 0}
- .hero .scope,.caption-note{font-size:15px}
- .plan p:not(.eyebrow),.steps,.related-case p,.observations p:not(.caption-note,.eyebrow){font-size:17px;line-height:1.55}
- .plan h3,.observations h3,.related-case h3{font-size:20px}
- .finding .source-links button,.observations .source-links button{min-height:40px}
- .paired :is(#pairs,#relative) span{font-size:13px}
-}
-@media(max-width:365px){
- .paired #relative span{font-size:11px}
-}
-@media print{
- .plan p:not(.eyebrow),.steps,.related-case p,.observations p:not(.caption-note,.eyebrow){font-size:11pt}
- .hero .scope{font-size:10pt}
- .plan h3,.observations h3,.related-case h3{font-size:13pt;break-after:avoid}
- .plan,.observations{padding:12px 0}
- .finding .source-links,.observations .source-links,.observations .poster{display:none}
-}
 </style>
 </head>
 <body>
@@ -729,214 +478,20 @@ td:first-child small{display:block;margin-left:0}
 <symbol id="i-stop" viewBox="0 0 24 24"><circle cx="12" cy="14" r="8"/><path d="M9 2h6m-3 0v4m5 2 3-3m-8 9 3-4"/></symbol>
 <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
 </defs></svg>
-<a class="skip" href="#findings">Skip to findings</a>
+<a class="skip" href="#film">Skip to film</a>
 <header><div class="wrap top">
 <a class="brand" href="#home"><i aria-hidden="true"></i><b>DÖRR <span>MOTORSPORT</span></b></a>
-<nav aria-label="Report"><a href="#findings">Contents</a><a href="#workshop">Practice</a><a href="#film">Video</a><a href="#timings">Stop log</a><a href="#sources">Sources</a></nav>
+<nav aria-label="Report"><a href="#film">Film</a><a href="#compare">Compare</a><a href="#timings">Timing</a><a href="#workshop">Workshop</a><a href="#sources">Sources</a></nav>
 <span class="season mono">DTM <b>2026</b></span>
 </div></header>
 <main id="home" class="wrap">
 <section class="hero">
-<p class="eyebrow">DTM 2026 &nbsp; / &nbsp; McLaren 720S GT3 EVO</p>
-<h1>Pit stop review</h1>
-<p class="byline">#25 Ben Dörr &nbsp; · &nbsp; #16 Timo Glock</p>
-
-<h2>Decisions for the next practice</h2>
-<p><strong>Start with wheel security.</strong> Dörr reported a loose wheel at Turn 1 after the Nürburgring stop. Reconstruct the right-front confirmation and release before timing the crew.</p>
-<p><strong>Rehearse a gun failure.</strong> The team reported a gun change during Glock’s 21.9 s stop at Zandvoort. Time how quickly the crew recognises the fault and resumes work safely.</p>
-<p><strong>Practise #16’s second stop.</strong> It took longer than the first in six of seven Sunday races with both times available. Measure which step slips after the crew resets the box.</p>
-
-<h2>The recurring deficit</h2>
-<p>On <strong>23 of 27 stops</strong>, a Dörr car took longer than the middle time of the other teams in the same race and pit window. The typical difference was <strong>0.9 s</strong>. Even after removing the two Zandvoort equipment incidents and the Nürburgring loose-wheel incident, <strong>20 of 24 stops</strong> were slower, typically by <strong>0.5 s</strong>.</p>
-<p class="scope">The broadcasts provided comparable times for 15 pit windows. The TV clock sometimes stops before a car moves or runs beyond departure. The figures cannot identify the cause of the recurring delay or predict how much time the team can recover.</p>
-<button class="briefing" data-watch="debrief" data-at="0"><svg><use href="#i-play"/></svg>Watch the two-minute debrief</button>
-</section>
-<details id="findings" class="directory">
-<summary>Contents</summary>
-<ol>
-<li><a href="#release">Right-front wheel security</a></li>
-<li><a href="#gun">Equipment failures at Zandvoort</a></li>
-<li><a href="#pace">Pace across both cars</a></li>
-<li><a href="#repeat">Glock’s second stop</a></li>
-<li><a href="#workshop">Practice plan and acceptance criteria</a></li>
-</ol>
-<a href="#video-notes">A. What the cameras can establish</a>
-<a href="#film">B. Video library</a>
-<a href="#timings">C. Timing calculations and stop log</a>
-<a href="#sources">D. Sources and downloads</a>
-</details>
-
-<article class="finding" id="release">
-<div class="assessment">
-<p class="eyebrow">01 &nbsp; / &nbsp; Safety &nbsp; · &nbsp; Nürburgring Race 2</p>
-<h2>Was the right front confirmed before #25 left?</h2>
-<h3>Problem</h3>
-<p>Dörr reported a loose wheel after leaving the box. Race coverage identifies the right front. The final tool contact is partly hidden, and the broadcast does not capture the crew’s confirmation. Both the wheel’s condition and the release decision need investigation.</p>
-<h3>Recommendation</h3>
-<p><strong>The crew chief should lead the review.</strong> Ask the right-front operator and the person who authorised release to reconstruct the sequence independently. Align their accounts with pit video and audio where available. Record what each person saw or heard before the car came down and before it moved. Leave missing events marked unknown.</p>
-<p>Have the responsible engineer review the wheel, nut, hub and gun records for that stop. Before the next timed run, simulate a missing corner confirmation in a stationary drill. The crew should withhold release until every required check is complete.</p>
-</div>
-<div class="support">
-<h3>Evidence</h3>
-<p>The replay shows the gun clear the hub at <strong>3.8 s</strong>, rise at <strong>4.4 s</strong> and the car start moving at <strong>4.7 s</strong>. These are positions in the replay. A raised gun alone cannot establish that the wheel was secure or that the crew received a confirmation.</p>
-<div class="source-links"><button data-watch="NUR-R2-25-replay" data-at="1.4">Replay · last right-front contact and departure</button><button data-watch="NUR-R2-25-live" data-at="46.6">Live footage · Turn 1 and driver radio</button><span data-ref="wheel"></span></div>
-</div>
-</article>
-
-<article class="finding" id="gun">
-<div class="assessment">
-<p class="eyebrow">02 &nbsp; / &nbsp; Equipment &nbsp; · &nbsp; Zandvoort Race 2</p>
-<h2>#16 spent 21.9 seconds in the box</h2>
-<h3>Problem</h3>
-<p>The team reported a broken wheel gun and a replacement on Glock’s second stop. He took <strong>14.9 s longer</strong> than the other teams’ median of 7.0 s. This was the largest difference in the sample. The failure happened off camera, so the part of that delay spent obtaining a working tool is unknown.</p>
-<h3>Recommendation</h3>
-<p><strong>Run a separate failure drill.</strong> The equipment lead should identify the gun from the service records and check the response against DTM Article 39. In a controlled simulation, record the fault, the operator’s call, the first resumed work and the final corner confirmation. Do not pass a gun between crew members.</p>
-<p>Compare repeat drills with the initial run. If the call comes late, practise recognition. If the call is prompt but work resumes late, review access to the working tool. Count a faster run only if the crew completes every check.</p>
-</div>
-<div class="support">
-<h3>Evidence</h3>
-<p>The director returns to #16 about 16 s into the stop. A mechanic is working at the right front. That view does not identify which gun failed.</p>
-<div class="source-links"><button data-watch="ZAN-R2-16-stop2" data-at="17.4">#16 · final work and departure</button><button data-proof="r4-16-2">Glock’s 21.9 s and the field times</button><span data-ref="gun"></span><a href="https://www.adac-sport.com/Virtual_Noticeboard_DTM_Sachsenring_551338/docs/14_DTM_2026_sporting_regulations_approved_clean.pdf#page=38" target="_blank" rel="noopener">DTM Article 39 · wheel-gun failure</a></div>
-</div>
-<section class="related-case" id="nut">
-<h3>#25 had a different problem at the same race</h3>
-<p>Dörr reported a sticking right-rear nut. His first stop took 9.7 s and his second took 7.5 s. The camera cuts away while the crew is still at the rear, so the full 2.2 s difference cannot be attributed to the nut.</p>
-<p><strong>Trace the parts separately.</strong> Check the wheel, nut, hub and tool identifiers against earlier delays. Distinguish repeated removal attempts from fitting problems before changing the drill.</p>
-<div class="source-links"><button data-watch="ZAN-R2-25-stop1" data-at="4.4">#25 · right-rear work before the camera cut</button><button data-proof="r4-25-1">First stop · 9.7 s</button><button data-proof="r4-25-2">Second stop · 7.5 s</button><span data-ref="nut"></span></div>
-</section>
-</article>
-
-<article class="finding" id="pace">
-<div class="assessment">
-<p class="eyebrow">03 &nbsp; / &nbsp; Routine pace &nbsp; · &nbsp; Both cars</p>
-<h2>Both cars show a recurring pace deficit</h2>
-<h3>Problem</h3>
-<p>Both cars were slower than the other teams’ median in <strong>nine of the 12 pit windows</strong> where both could be compared. Even after excluding the three incidents, 20 of the remaining 24 stops took longer than the other teams’ median.</p>
-<h3>Recommendation</h3>
-<p>Use the <a href="#workshop">same timing method</a> for both cars. First identify which side finishes last. Then work backwards to the first step where that side starts losing time. A faster wheel change on the other side may leave the total unchanged.</p>
-</div>
-<div class="support">
-<h3>Evidence</h3>
-<p>#25 took longer than the reference time on 12 of 14 stops. #16 took longer on 11 of 13. The pattern affects both cars, but they can lose time for different reasons.</p>
-<div class="distribution">
-<h4>Each square is one stop, in race order</h4>
-<div id="distribution"></div>
-<div class="key"><span>Longer</span><span>Quicker</span><span>Equal</span></div>
-<p>Select a square to see the car’s TV time and the other teams’ times in that pit window.</p>
-</div>
-<p><a href="#calculation">How the 0.9 s and 0.5 s differences were calculated</a></p>
-</div>
-</article>
-
-<article class="finding" id="repeat">
-<div class="assessment">
-<p class="eyebrow">04 &nbsp; / &nbsp; Repeatability &nbsp; · &nbsp; #16</p>
-<h2>Glock’s second stop took longer in six of seven Sunday races</h2>
-<h3>Problem</h3>
-<p>The middle of the seven changes from first to second stop was <strong>+1.9 s</strong>. Excluding the gun failure at Zandvoort, the second stop still took longer in five of six races. The last three differences were smaller, and at the Sachsenring the second stop was quicker.</p>
-<h3>Recommendation</h3>
-<p>Reproduce the reset between stops on #16. Check whether wheel placement, hose position or tool access changes after the first stop. Judge improvement by the second stop’s actual duration. A smaller difference caused by slowing the first stop would be a false improvement.</p>
-</div>
-<div class="support">
-<h3>Evidence</h3>
-<div class="paired"><div class="pair-key"><span>Race 2 · #16</span><span>Stop 1 → 2 (s)</span><span>Change</span></div>
-<div id="pairs" aria-label="Glock’s first and second stops in the same Sunday race"></div></div>
-<p>Each time opens the source frame. The Norisring broadcast did not provide both times for #16.</p>
-<h4>Could a slower second pit window explain the pattern?</h4>
-<p>Four races have field times for both stops. Excluding the gun failure at Zandvoort leaves three. In all three, #16 fell further behind on stop two. The table shows how many seconds longer Glock took than the other teams’ median in each window.</p>
-<div class="paired">
-<div class="pair-key"><span>Race 2 · #16</span><span>Stop 1 → 2 (s)</span><span>Change</span></div>
-<div id="relative" aria-label="Glock’s time above the field median for each pit window"></div></div>
-<p>At the Lausitzring, for example, the other teams’ median stayed at 7.0 s. Glock went from 7.4 s to 9.3 s. The field’s pace alone cannot explain this change. Three races are too few to identify a common cause, and individual traffic holds remain possible.</p>
-</div>
-</article>
-<section class="block plan" id="workshop">
-<p class="eyebrow">05 &nbsp; / &nbsp; Proposed practice plan</p>
-<h2>Find the first delay that changes the finish time</h2>
-<p>Start with #16, then repeat on #25. The race engineer should use the same timing marks on both cars. Keep the missing-confirmation and gun-failure drills separate from the routine pace runs.</p>
-<h3>1. Establish a baseline</h3>
-<p>Run ten pairs of stops per car with the usual crew, consistent stopping marks and a race-style reset between stops. Keep the initial setup unchanged. Synchronise overhead, side and pit-exit video with crew audio. Enter each event in seconds from standstill. Leave events you cannot see or hear blank. Use a fresh copy for each change and label it in the trial column.</p>
-<p><a href="practice-log.csv" download>Download the practice log for both cars (CSV)</a></p>
-<h3>2. Work backwards from the last confirmation</h3>
-<ol class="steps">
-<li><strong>Find the last corner.</strong> Mark all four confirmations, the drop, the release call and first movement. If all corners finish on time, look for a wait before the drop or a traffic hold before release.</li>
-<li><strong>Follow the slower side.</strong> Measure when the rear gun clears the hub, when it reaches the front and when the front is confirmed. A late rear finish points to rear service. Normal rear timing followed by late front contact points to tool travel or staging.</li>
-<li><strong>Check the lift only if the wheel crew waits.</strong> Mark when the crew is ready to pull, when the tyre clears the ground and when the wheel comes off. A visible rise alone tells us little about time lost.</li>
-</ol>
-<h3>3. Decide whether to keep a change</h3>
-<p>Change one factor and repeat the same pairs. Measure each stop from standstill to first movement. Compare median times for first and second stops separately. Also check the slowest runs, rechecks and every missed confirmation. Report traffic holds and faults separately so the reason for an unusually long run stays visible.</p>
-<p class="decision"><strong>Keep the change only if the second stop itself gets quicker</strong> and the measured step improves without slowing the first stop or increasing rechecks. Require all corner confirmations on every run. Repeat the test if the difference is too small to distinguish from normal variation.</p>
-</section>
-<section class="block observations" id="video-notes">
-<p class="eyebrow">Appendix A &nbsp; / &nbsp; Video evidence</p>
-<h2>Where to look in practice</h2>
-<p>These clips show when a difference becomes visible. Each comparison answers a different question. None establishes a season-wide cause.</p>
-
-<section class="second-case" id="oschersleben">
-<p class="eyebrow">Oschersleben &nbsp; / &nbsp; Race 2 &nbsp; · &nbsp; Stop 2</p>
-<div class="blockhead"><h3>When did the 1.2 s difference between the cars appear?</h3>
-<p><strong>Most of the difference was visible by the drop.</strong> On their second stops, the noses settled at about <button class="text-btn" data-clip="OSC-R2-25-stop2" data-at="8.55">7.2 s for #25</button> and <button class="text-btn" data-clip="OSC-R2-16-stop2" data-at="12.1">8.2 s for #16</button>. The final TV times were 7.5 s and 8.7 s.</p>
-<p>This compares two cars during the same window. It cannot explain the difference between Glock’s first and second stops. Traffic may have affected the drop, and a crouched mechanic alone cannot establish which corner finished last.</p></div>
-<div class="os-switch"><div class="toggle" role="group" aria-label="Compare elapsed time from the TV clock start"><button data-os="0">5.5 s</button><button data-os="1">6.5 s</button><button data-os="2" class="on">7.5 s</button><button data-os="3">8.7 s</button></div><p id="os-observation" aria-live="polite"></p></div>
-<div class="comparisons still-pair">
-<button id="still25" data-clip="OSC-R2-25-stop2" data-at="8.9"><span class="pair-label"><span><i class="dot teal"></i>#25 &nbsp; Ben Dörr</span><span class="os-play">Open clip ↗</span></span><img src="stills/osc-25-2.jpg" id="crop25" width="680" height="408" alt="Dörr at the front of the box and his TV clock"></button>
-<button id="still16" data-clip="OSC-R2-16-stop2" data-at="11.4"><span class="pair-label"><span><i class="dot"></i>#16 &nbsp; Timo Glock</span><span class="os-play">Open clip ↗</span></span><img src="stills/osc-16-2.jpg" id="crop16" width="680" height="408" alt="Glock at the front of the box and his TV clock"></button>
-</div>
-
-<p class="caption-note">The first three pairs use the running TV clocks. At 8.7 s, #25’s display has held at 7.5 s for 1.2 s. The drop estimates are approximate to a few tenths.</p>
-</section>
-
-<section id="compare" class="second-case">
-<p class="eyebrow">Nürburgring &nbsp; / &nbsp; #25 &nbsp; · &nbsp; Saturday and Sunday</p>
-<h3>Was the delay already visible when the gun reached the front?</h3>
-<p>The gun reached the right front about <strong>5.0 s after standstill on Saturday and 5.7 s on Sunday</strong>. The moving camera and estimated alignment make the 0.7 s difference approximate. It includes rear service and the move forward. The footage cannot separate the two or link either to the loose wheel.</p>
-<div class="source-links"><button data-watch="debrief" data-at="0">Watch both stops together</button><button data-watch="NOR-R2-25-stop1" data-at="5.7">Norisring · full rear-to-front sequence</button></div>
-<div class="wide" id="sync">
-
-
-<div class="comparisons">
-<div><div class="pair-label"><span><i class="dot teal"></i>Saturday <em>R1</em></span><b>≈ 5.0 s <small>to right front</small></b></div>
-<video id="sat" muted playsinline preload="metadata" poster="stills/NUR-R1-25.jpg" src="clips/NUR-R1-25.mp4" aria-label="Saturday, Ben Dörr, right side"></video></div>
-<div><div class="pair-label"><span><i class="dot"></i>Sunday <em>R2</em></span><b>≈ 5.7 s <small>to right front</small></b></div>
-<video id="sun" muted playsinline preload="metadata" poster="stills/NUR-R2-25-live.jpg" src="clips/NUR-R2-25-live.mp4" aria-label="Sunday, Ben Dörr, right side"></video></div>
-</div>
-<div class="compare-controls">
-<button class="accent" id="pair-play">Play ½×</button><button class="ico" id="pair-prev" aria-label="Back one tenth of a second"><svg><use href="#i-prev"/></svg></button>
-<output class="mono" id="elapsed" for="slider">+5.0 s</output>
-<button class="ico" id="pair-next" aria-label="Forward one tenth of a second"><svg><use href="#i-next"/></svg></button>
-<input type="range" min="-1.5" max="8.5" step="0.01" value="5" id="slider" aria-label="Seconds from estimated standstill for both videos">
-<div class="jump"><button data-seek="0">Standstill</button><button data-seek="5">+5.0 s</button><button data-seek="5.7">+5.7 s</button></div>
-</div>
-
-<p class="caption-note">Zero is estimated standstill, at 8.0 s in the <button class="text-btn" data-clip="NUR-R1-25" data-at="8">Saturday clip</button> and 12.5 s in the <button class="text-btn" data-clip="NUR-R2-25-live" data-at="12.5">Sunday clip</button>. Select +5.0 s and +5.7 s to check the operator’s position.</p>
-</div>
-</section>
-
-<section class="second-case" id="departure">
-<p class="eyebrow">Lausitzring and Spielberg &nbsp; / &nbsp; #25 &nbsp; · &nbsp; Race 2</p>
-<h3>Does the clock stop when the car moves?</h3>
-<p>At the Lausitzring, the TV display settles at 10.0 s about <strong>2.7 s before visible movement</strong>. At Spielberg, #7 passes at the drop and #25 moves about 1.4 s later. Neither view reveals the release call. Do not assign either interval to driver reaction or add it to the TV time.</p>
-<div class="source-links"><button data-watch="LAU-R2-25-stop2" data-at="8.9">Lausitzring · watch #25 behind #19</button><button data-watch="debrief" data-at="94.6">Lausitzring · magnified car and clock</button><button data-watch="RBR-R2-25-stop1" data-at="9.7">Spielberg · passing traffic</button></div>
-</section>
-
-<section class="second-case" id="hardware">
-<p class="eyebrow">Nürburgring &nbsp; / &nbsp; #25 &nbsp; · &nbsp; Race 2</p>
-<h3>Would faster jacks shorten the stop?</h3>
-<p><strong>There is no evidence yet to justify a purchase.</strong> In the clip, the car appears stationary at 12.5 s. The right-rear gun is already in place when the nose visibly rises around 13.3–13.6 s. The camera cannot show when the lance connects or whether the crew waits for tyre clearance.</p>
-<button class="poster" data-watch="NUR-R2-25-live" data-at="12.2">Watch the right rear as the car rises</button>
-<details class="diagnostic"><summary>Only if the crew repeatedly waits for tyre clearance</summary>
-<div class="method">
-<p>Compare the current lance with a working spare of the same approved type on the same car. Hold the operator, supply and settings constant. If authorised pressure data are available, separate the wait for pressure from the time between pressure rise and tyre clearance.</p>
-<p>If the delay occurs before pressure rises, review connection attempts and hose pull. If it occurs afterwards, ask the equipment engineer to check the supply and the car’s air system. Continue only if earlier clearance advances wheel removal and shortens the full stop.</p>
-<p>DTM rules require jack pressure to be logged for scrutineering. Confirm team access before relying on it. The lance must be operated manually. Guides solely for insertion are permitted. Raising pressure or compensating for pressure loss is prohibited. Check homologation and current bulletins before changing equipment.</p>
-<div class="source-links"><a href="https://www.adac-sport.com/Virtual_Noticeboard_DTM_Sachsenring_551338/docs/14_DTM_2026_sporting_regulations_approved_clean.pdf#page=27" target="_blank" rel="noopener">DTM Article 28.7.5 · pressure recording</a><a href="https://www.adac-sport.com/Virtual_Noticeboard_DTM_Sachsenring_551338/docs/14_DTM_2026_sporting_regulations_approved_clean.pdf#page=46" target="_blank" rel="noopener">DTM Article 46 · pit equipment</a><a href="https://www.adac-sport.com/Virtual_Noticeboard_DTM_Sachsenring_551338/docs/14_DTM_2026_sporting_regulations_approved_clean.pdf#page=4" target="_blank" rel="noopener">DTM Article 5 · homologation</a></div>
-</div></details>
-</section>
+<div><p class="eyebrow">McLaren &nbsp;/&nbsp; #25 Ben Dörr &nbsp; + &nbsp; #16 Timo Glock</p>
+<h1>Pit stop review<span>.</span></h1></div>
+<p class="intro"><strong>Check #25’s right-front release first. For pace, practise #16’s second stop.</strong> It was slower in six of seven Sunday races with both times available. At Oschersleben most of the gap to #25 had opened by the drop. <a href="#workshop">Practice plan ↓</a></p>
 </section>
 <noscript>Enable JavaScript for the player, comparison and timing table. The <a href="Pit-stop-debrief.mp4">film</a>, <a href="clip-index.csv">cut list</a> and <a href="stop-times.csv">timing observations</a> also open separately.</noscript>
-<section id="film" class="block" aria-label="Video review">
-<p class="eyebrow">Appendix B &nbsp; / &nbsp; Race footage</p>
-<div class="blockhead"><h2>Video library</h2><p>The two-minute film is silent. Choose a race clip below the player for broadcast audio. Select a cue to pause at that moment, then step through the frames.</p></div>
+<section id="film" aria-label="Video review">
 <div class="studio">
 <div class="player" id="viewer">
 <div class="screen"><video controls preload="metadata" playsinline id="main-video" poster="stills/debrief.jpg" src="Pit-stop-debrief.mp4" aria-label="Review film"></video><button class="first-play" id="first-play" aria-label="Play film" hidden><svg><use href="#i-play"/></svg></button></div>
@@ -960,56 +515,116 @@ td:first-child small{display:block;margin-left:0}
 <div class="rail-head">
 <div class="row-title"><h3>Film library</h3><span class="mono muted" id="library-count">14 CUTS + FILM</span></div>
 <div class="controls"><div id="car-filter" class="toggle" role="group" aria-label="Filter cuts by car"><button class="on" data-car="">All</button><button data-car="25">#25</button><button data-car="16">#16</button></div>
-<button class="mini" id="expand" aria-controls="rail" aria-expanded="false">Show all clips</button>
-</div>
+<button class="mini" id="expand" aria-expanded="false">Show all</button>
+<button class="ico arrow" id="left" aria-label="Previous clips"><svg><use href="#i-prev"/></svg></button><button class="ico arrow" id="right" aria-label="Next clips"><svg><use href="#i-next"/></svg></button></div>
 </div>
 <div class="rail" id="rail" aria-label="Video selection"></div>
 <div class="library-foot"><details class="info controls-help"><summary>Frame review controls</summary><p>Select a time to pause on that picture. Use the arrows beside the clock or the comma and full stop keys to step one encoded frame. The loop button repeats the selected interval up to the next marker. Select ¼× or ½× for slow motion. Broadcast frames can repeat, and a camera cut can hide work between two markers.</p></details><a download href="review-cues.csv"><svg><use href="#i-down"/></svg> Cue sheet · CSV</a></div>
 </section>
 
+<section class="block" id="compare">
+<p class="eyebrow">01 &nbsp; / &nbsp; Nürburgring &nbsp; · &nbsp; #25</p>
+<div class="blockhead"><h2>When did the gap open?</h2>
+<p>On Sunday the gun reached the right front about <strong>0.7 s later</strong> than on Saturday. That difference was present before the front change. Neither view explains the loose wheel.</p></div>
+<div class="comparisons">
+<div><div class="pair-label"><span><i class="dot teal"></i>Saturday <em>R1</em></span><b>≈ 5.0 s <small>to right front</small></b></div>
+<video id="sat" muted playsinline preload="metadata" poster="stills/NUR-R1-25.jpg" src="clips/NUR-R1-25.mp4" aria-label="Saturday, Ben Dörr, right side"></video></div>
+<div><div class="pair-label"><span><i class="dot"></i>Sunday <em>R2</em></span><b>≈ 5.7 s <small>to right front</small></b></div>
+<video id="sun" muted playsinline preload="metadata" poster="stills/NUR-R2-25-live.jpg" src="clips/NUR-R2-25-live.mp4" aria-label="Sunday, Ben Dörr, right side"></video></div>
+</div>
+<div class="compare-controls">
+<button class="accent" id="pair-play">Play ½×</button><button class="ico" id="pair-prev" aria-label="Back one tenth of a second"><svg><use href="#i-prev"/></svg></button>
+<output class="mono" id="elapsed" for="slider">+5.0 s</output>
+<button class="ico" id="pair-next" aria-label="Forward one tenth of a second"><svg><use href="#i-next"/></svg></button>
+<input type="range" min="-1.5" max="8.5" step="0.01" value="5" id="slider" aria-label="Seconds from estimated standstill for both videos">
+<div class="jump"><button data-seek="0">Standstill</button><button data-seek="5">+5.0 s</button><button data-seek="5.7">+5.7 s</button></div>
+</div>
+<div class="under split"><p><b>Alignment</b> Zero marks estimated standstill, at 8.0 s in the <button class="text-btn" data-clip="NUR-R1-25" data-at="8">Saturday clip</button> and 12.5 s in the <button class="text-btn" data-clip="NUR-R2-25-live" data-at="12.5">Sunday clip</button>. The visual marks are approximate to a few tenths. The camera pans across the rear-to-front move.</p>
+<p><b>Interpretation</b> Split rear service from the walk forward with an overhead view. Saturday’s timer overran the departure. Sunday’s live feed cuts away before departure. Use the <button class="text-btn" data-clip="NUR-R2-25-replay" data-at="3.3">replay</button> to inspect the last contact.</p></div>
+<div class="second-case" id="oschersleben">
+<p class="eyebrow">Oschersleben &nbsp; / &nbsp; Race 2 &nbsp; · &nbsp; Stop 2</p>
+<div class="blockhead"><h2>About a second apart by the drop</h2><p>The noses reach their low point at about <button class="text-btn" data-clip="OSC-R2-25-stop2" data-at="8.55">7.2 s for #25</button> and <button class="text-btn" data-clip="OSC-R2-16-stop2" data-at="12.1">8.2 s for #16</button> on the TV clocks. Final readings were 7.5 and 8.7 s. Most of the 1.2 s difference was already visible by the drop. Look at each car’s left front, on screen right.</p></div>
+<div class="os-switch"><div class="toggle" role="group" aria-label="Compare elapsed time from the TV clock start"><button data-os="0">5.5 s</button><button data-os="1">6.5 s</button><button data-os="2" class="on">7.5 s</button><button data-os="3">8.7 s</button></div><p id="os-observation" aria-live="polite"></p></div>
+<div class="comparisons still-pair">
+<button id="still25" data-clip="OSC-R2-25-stop2" data-at="8.9"><span class="pair-label"><span><i class="dot teal"></i>#25 &nbsp; Ben Dörr</span><span class="os-play">Open clip ↗</span></span><img src="stills/osc-25-2.jpg" id="crop25" width="680" height="408" alt="Dörr at the front of the box and his TV clock"></button>
+<button id="still16" data-clip="OSC-R2-16-stop2" data-at="11.4"><span class="pair-label"><span><i class="dot"></i>#16 &nbsp; Timo Glock</span><span class="os-play">Open clip ↗</span></span><img src="stills/osc-16-2.jpg" id="crop16" width="680" height="408" alt="Glock at the front of the box and his TV clock"></button>
+</div>
+<div class="under split"><p><b>Alignment</b> The first three pairs match the running TV clocks. At 8.7 s elapsed, #25’s display has held at 7.5 s for 1.2 s. To check the drop, use the links above and step through the nose movement relative to the fixed 90 / 91 sign. The visual mark is approximate to a few tenths.</p><p><b>What this narrows down</b> Begin with the work before the car comes down. A driver’s reaction after the drop cannot explain the earlier difference. Pit traffic may influence when the team drops the car. A crouched mechanic alone cannot establish the last corner confirmed.</p></div>
+</div>
+</section>
+
 <section class="block" id="timings">
-<p class="eyebrow">Appendix C &nbsp; / &nbsp; Timing evidence</p>
-<div class="blockhead" id="calculation"><h2>How to read the times</h2>
-<p>For each pit window, sort the other teams’ times. The middle time is the median. With an even number of times, take the average of the middle two. Subtract that median from the Dörr car’s time. Positive numbers mean a longer stop.</p>
-<p>At the <button class="text-btn" data-proof="r14-16-1">Sachsenring, Race 2, stop 1</button>, Glock took 7.3 s and the other teams’ median was 6.4 s. His stop took <strong>7.3 − 6.4 = 0.9 s longer</strong>.</p>
-<p>Sort the 27 differences. The 14th value is the middle one, <strong>+0.9 s</strong>. Remove #25’s first and #16’s second stops at Zandvoort on Sunday and #25’s Sunday stop at the Nürburgring. The two middle differences among the remaining 24 are +0.50 and +0.55 s. Their average rounds to <strong>+0.5 s</strong> at the precision of the TV clocks.</p>
-<p>Across 16 broadcasts, 38 stop times were available. Of those, 27 had a field comparison. A dash in the difference column means the comparison is unavailable. Two additional entries give incident context, and one is an estimate from video.</p></div>
+<p class="eyebrow">02 &nbsp; / &nbsp; Timing evidence</p>
+<div class="blockhead"><h2>How often were we slower?</h2><p>We compared each car with the median of other cars shown in the same race and pit window. A positive gap means a longer displayed time. The sample covers <strong>15 windows</strong> with readable field graphics.</p></div>
+<div class="stats">
+<div><strong>23<span> / 27</span></strong><p>Slower than the median</p></div>
+<div><strong>+0.9<span> s</span></strong><p>Median of the 27 gaps</p></div>
+<div><strong>8<span> / 27</span></strong><p>At least 2 s slower</p></div>
+<div><strong>+14.9<span> s</span></strong><p><button class="text-btn" data-proof="r4-16-2">Largest gap · #16 Zandvoort</button></p></div>
+</div>
+<div class="sensitivity split">
+<p><b>Both cars were affected.</b> &nbsp; #25 was slower in 12 of 14 comparisons and #16 in 11 of 13. In <strong>9 of 12 windows</strong> with both cars measured, both were slower than the other cars’ median. That makes shared procedures worth checking alongside individual stops.</p>
+<p><b>Without the three reported faults</b> &nbsp; Removing the two Zandvoort incidents and the Nürburgring release leaves 20 of 24 stops slower than the comparison median. The median gap falls to about <strong>+0.5 s</strong>. Conditions and timing methods can affect each gap.</p>
+</div>
 <div class="panel">
 <div class="table-head">
 <div class="row-title"><h3>Stop log</h3><span class="mono muted" id="row-count"></span></div>
 <div class="selects">
 <select id="choose-car" aria-label="Car"><option value="">Both cars</option><option value="25">#25 Dörr</option><option value="16">#16 Glock</option></select>
 <select id="choose-track" aria-label="Circuit"><option value="">All circuits</option></select>
-<select id="order" aria-label="Order"><option value="gap">Largest difference</option><option value="calendar">Race order</option><option value="time">Longest stop</option><option value="quick">Quickest stop</option></select>
+<select id="order" aria-label="Order"><option value="gap">Largest gap</option><option value="calendar">Race order</option><option value="time">Longest stop</option><option value="quick">Quickest stop</option></select>
 </div></div>
 <div id="selection" class="selection" aria-live="polite"></div>
-<div class="table-caption"><span>Select a time to inspect the broadcast frame and comparison.</span><label><input id="matched" type="checkbox"> Only stops with a comparison</label></div>
-<table id="log"><thead><tr><th>Race</th><th>Car</th><th>Stop</th><th>Time</th><th class="extra">Others’ median</th><th>Diff.</th><th class="extra">Vs median</th><th>Film</th></tr></thead><tbody id="results"></tbody></table>
+<div class="table-caption"><span>Select a time to inspect the broadcast frame and comparison.</span><label><input id="matched" type="checkbox"> Matched only</label></div>
+<table id="log"><thead><tr><th>Race</th><th>Car</th><th>Stop</th><th>Time</th><th class="extra">Others’ median</th><th>Gap</th><th class="extra">Vs median</th><th>Film</th></tr></thead><tbody id="results"></tbody></table>
 <div class="foot-row"><button id="more" class="mini">Show all stops</button><span class="legend"><span class="extra">Bars capped at +4 s</span><i class="dot"></i>Longer <i class="dot teal"></i>Quicker <span>— No comparison</span></span></div>
 </div>
 <details class="info"><summary>How the timings were read and checked</summary>
 <div class="method">
-<div><h4>What is included</h4><p>The sample covers all 16 official race broadcasts. DRR identifies #25 and GLO identifies #16. Short shots or unreadable graphics may leave gaps. The 14 clips show 13 stops, including a second view of the Nürburgring incident.</p>
-<p>The two context entries for #16 and the standstill-to-motion estimate for #25 at the Nürburgring are excluded from comparisons. The Nürburgring replay adds no separate stop.</p></div>
-<div><h4>Which cars count</h4><p>Read the car’s settled TV clock. On the field graphic for the same race and stop, exclude both Dörr cars, blanks, retirements without a time and visibly active clocks. The retained graphics have 14 to 19 other readings each. Partial tables with fewer cars, such as the early Zandvoort Race 1 graphic, are excluded.</p><p>Displayed outliers remain, including 4.0 s for #29 at Zandvoort. The still-running 3.4 s for #48 at the second Lausitzring stop is excluded. A median between two tenths can yield a gap ending in 0.05 s. The summary for each selection rounds the middle difference to the nearest tenth of a second.</p></div>
-<div><h4>Limits of the TV clock</h4><p>These are TV readings. The graphics may lag, follow different triggers or continue beyond departure. A time can be captured in the live tower even when the later table has no entry. The bar scale stops at 4 s so smaller differences remain legible. Exact gaps are printed beside the bars.</p>
-<p>Some pit windows have better coverage than others. A timing graphic can establish a difference even when the camera misses the work. The sample cannot establish crew responsibility.</p></div></div></details>
+<div><h4>What is included</h4><p>We screened the official feeds for all 16 races, using sampled frames and the timing tower to locate DRR (#25) and GLO (#16). We checked candidate sequences visually. Brief shots and unreadable clocks can be missed. The 14 retained cuts cover 13 stops, including one replay of the same event.</p>
+<p>The log has 38 standard TV readings, two context entries for #16 and one standstill-to-motion estimate for #25 at the Nürburgring. Only the 27 standard readings with a matching field graphic enter the gap statistics. The replay has no separate timing entry.</p></div>
+<div><h4>How to reproduce a gap</h4><p>Read the car’s settled TV clock. On the field graphic for the same race and stop, exclude both Dörr cars, blanks, retirements without a time and visibly active clocks. The retained graphics have 14 to 19 other readings each. We left out partial tables with fewer cars, such as the early Zandvoort Race 1 graphic. Subtract the median of the retained times from the car’s time.</p><p>Displayed outliers remain, including 4.0 s for #29 at Zandvoort. The still-running 3.4 s for #48 at the second Lausitzring stop is excluded. A median between two tenths can yield a gap ending in 0.05 s. Selection medians are rounded to the nearest tenth.</p></div>
+<div><h4>What the clock can tell us</h4><p>These are TV readings. The graphics may lag, follow different triggers or continue beyond departure. A time can be captured in the live tower even when the later table has no entry. The bar scale stops at 4 s so smaller differences remain legible. Exact gaps are printed beside the bars.</p>
+<p>This is a selected sample, with more coverage of some windows than others. Do not equate the gap with a certain time saving, a race result or a specific mechanic’s delay. A missing clip means no useful view was retained.</p></div></div></details>
 </section>
 
+<section class="block" id="workshop">
+<p class="eyebrow">03 &nbsp; / &nbsp; Workshop plan</p>
+<div class="blockhead"><h2>What I would change in practice</h2><p>Resolve the Nürburgring release question first. Then run paired stops on #16, with the crew resetting the box as they would between race stops. Keep every required confirmation in place.</p></div>
+<div class="practice">
+<h3>Why practise the second stop?</h3>
+<p>For #16 the median change from first to second was <strong>+1.9 s</strong> in seven Sunday pairs. Even excluding the reported Zandvoort gun failure, five of six second stops were longer. The last three differences were smaller. Check what changed over the season before assuming the early problem persists.</p>
+<div id="pairs" aria-label="Car 16, Sunday pit stop times"></div>
+<p>Each column compares the same car in the same race. Select a time for the source frame. Norisring has no complete #16 pair. These are raw TV differences, so the two pit windows can have different conditions.</p>
+</div>
+<div class="actions">
+<article><div class="priority mono">01 &nbsp; RELEASE</div><div><h3>Reconstruct the last right-front contact</h3><p>Line up visible gun contact, corner confirmation, jack drop, release authorisation and first motion. Compare the recorded sequence with the team’s required order. Where a signal is missing, mark it unknown. Article 46.2 prohibits systems that detect or report wheel-nut tightening torque.</p><p><b>Workshop measure</b> &nbsp; Count incomplete or conflicting confirmations separately from elapsed time. Review them before assessing pace.</p></div><div class="case"><button data-clip="NUR-R2-25-replay" data-at="3.3">#25 · Nürburgring replay</button><button data-clip="NUR-R2-25-live" data-at="46.6">Turn 1 and radio</button><span data-ref="wheel"></span></div></article>
+<article><div class="priority mono">02 &nbsp; RECOVERY</div><div><h3>Separate a stuck nut from a gun failure</h3><p>For #25, check the right-rear parts history and split removal from fitting. For #16, reconstruct the reported swap and identify the failed gun from equipment records. In the debrief, “spare handover” means the time until a replacement is available. Practise the approved recovery sequence without passing a gun between people (Art. 39.1).</p><p><b>Workshop measure</b> &nbsp; Time fault recognition to spare arrival, then spare arrival to verified completion. Record the affected corner and tool ID each time.</p></div><div class="case"><button data-clip="ZAN-R2-25-stop1" data-at="7.9">#25 · Zandvoort R2</button><span data-ref="nut"></span><button data-clip="ZAN-R2-16-stop2" data-at="17.4">#16 · Zandvoort R2</button><span data-ref="gun"></span></div></article>
+<article><div class="priority mono">03 &nbsp; PACE</div><div><h3>Run ten pairs and find the first part that slips</h3><p>Use a fixed overhead camera and a common time reference for both sides. Match car placement and crew. Record standstill, rear gun clear, first front contact, each corner confirmed, drop and first motion. Log interruptions separately.</p><p><b>If the gun arrives late</b> &nbsp; Check rear completion first. If that is on time, compare tool travel, hose routing and wheel staging after the reset. If front contact is on time but confirmation is late, review removal, wheel presentation and fitting separately.</p><p><b>If all four are confirmed on time</b> &nbsp; Check the wait for drop authorisation and traffic. Repeat the pairs after changing one factor. Keep changes that reduce the median second-stop gap without extra rechecks or missed confirmations.</p></div><div class="case"><a href="#compare">#25 · Linked comparison</a><a href="#oschersleben">Both cars · Left front</a><button data-clip="NOR-R2-25-stop1" data-at="9">#25 · Norisring transfer</button><button data-proof="r6-25-2">Lausitzring · 10.0 s</button></div></article>
+<article><div class="priority mono">04 &nbsp; DEPARTURE</div><div><h3>Separate service, traffic and driver response</h3><p>Use a fixed rear camera, pit-lane audio and wheel-speed traces to mark the drop, a clear lane, the actual release call and first movement. Log raised-wheel rotation as a separate review item. The Spielberg Race 1 penalty is reported independently of the Race 2 clips.</p><p><b>Workshop measure</b> &nbsp; Record time held for traffic separately from release-to-motion. Check whether each interval overlaps the TV clock before comparing totals.</p></div><div class="case"><button data-clip="LAU-R2-25-stop2" data-at="11.6">#25 · Lausitzring R2</button><button data-clip="RBR-R2-25-stop1" data-at="10.3">#25 · Spielberg R2</button><button data-clip="OSC-R2-16-stop2" data-at="12.5">#16 · Oschersleben R2</button><span data-ref="spinning"></span></div></article>
+<article id="hardware"><div class="priority mono">05 &nbsp; AIR JACKS</div>
+<div><h3>Does the crew wait for the car to lift?</h3>
+<p><b>Test the lance first.</b> At the Nürburgring, #25 appears stationary around 12.5 s in the Race 2 cut. The right-rear gun is at the wheel before the nose visibly rises around 13.3–13.6 s. The camera hides the connection and exact tyre clearance. The time before visible movement includes any jack travel to the ground. We cannot assign that whole interval to the operator or the hardware.</p>
+<p><b>Run ten paired stops.</b> Alternate the current lance and a known-good spare of the same approved type. Keep the car, operator, supply and settings fixed. Synchronise side video with an authorised jack-pressure recording if available. Mark standstill, first pressure rise, each rear tyre clear, first wheel off and departure. Record when each crew is ready to pull.</p>
+<p><b>If pressure starts late or varies,</b> check coupling attempts and hose pull. Test an insertion-only guide separately. The Krontec LL-03 Easy Push with LL-12 valve is an example of low-effort coupling that vents on withdrawal. Fitment and approval for these cars are unverified.</p>
+<p><b>If pressure starts promptly but clearance is late,</b> compare the approved supply equipment with a known-good set. If the delay follows the car, ask McLaren to check the inlet, lines and jacks against its service specification. Only pursue a faster lift if crew wait falls and the median first wheel-off and total stop times improve with all confirmations intact.</p>
+<p><b>2026 DTM limits.</b> Manual lance operation and insertion guides are permitted. Pressure increases and pressure-drop compensation are prohibited. Check the car’s homologation and current bulletins with McLaren and DTM Technical before changing parts. Article 28.7.5 requires jack pressure on the scrutineering logger. Confirm team access before relying on it.</p></div>
+<div class="case"><button data-clip="NUR-R2-25-live" data-at="12.5">#25 · Watch the lift</button><button data-clip="NUR-R1-25" data-at="8">#25 · Saturday reference</button>
+<a href="https://www.adac-sport.com/Virtual_Noticeboard_DTM_Sachsenring_551338/docs/14_DTM_2026_sporting_regulations_approved_clean.pdf#page=46" target="_blank" rel="noopener">DTM · Art. 46 · Equipment</a>
+<a href="https://www.adac-sport.com/Virtual_Noticeboard_DTM_Sachsenring_551338/docs/14_DTM_2026_sporting_regulations_approved_clean.pdf#page=27" target="_blank" rel="noopener">DTM · Art. 28.7.5 · Sensor</a>
+<a href="https://www.adac-sport.com/Virtual_Noticeboard_DTM_Sachsenring_551338/docs/14_DTM_2026_sporting_regulations_approved_clean.pdf#page=4" target="_blank" rel="noopener">DTM · Art. 5 · Homologation</a>
+<a href="https://krontec.de/katalog/pdf/Kapitel07_Lufthebeanlage/07-LL-03.pdf" target="_blank" rel="noopener">Krontec · LL-03 / LL-12</a></div></article>
+</div>
+</section>
 <section class="block last" id="sources">
-<p class="eyebrow">Appendix D &nbsp; / &nbsp; Evidence files</p>
-<div class="blockhead"><h2>Broadcasts &amp; data</h2><p>Footage and timing graphics come from the <a href="https://www.youtube.com/@DTM" target="_blank" rel="noopener">official DTM channel</a>. The clips, stills and tables work offline. Full race broadcasts, external reporting and regulations require an internet connection.</p></div>
+<p class="eyebrow">04 &nbsp; / &nbsp; Evidence files</p>
+<div class="blockhead"><h2>Broadcasts &amp; data</h2><p>Footage and timing graphics come from the <a href="https://www.youtube.com/@DTM" target="_blank" rel="noopener">official DTM channel</a>. The film, cuts, stills and tables work offline. Full replays and article links require an internet connection.</p></div>
 <div class="data-links"><a href="clip-index.csv" download>Clip timecodes</a><a href="stop-times.csv" download>Stop log</a><a href="field-times.csv" download>Other cars’ times</a><a href="broadcasts.csv" download>Source index</a></div>
 <div class="sources" id="broadcasts"></div>
 <div class="credits">The silent film uses slow motion, split screens, magnified details and analysis captions. The cuts keep the race feed’s framing and sound. All times next to the player are relative to the selected file. DTM links open the corresponding time in the full broadcast. Media remains credited to its respective rights holders.</div>
 </section>
 </main>
 <footer><div class="wrap"><span>DÖRR MOTORSPORT &nbsp; / &nbsp; DTM 2026</span><a href="#home">Back to top ↑</a></div></footer>
-<dialog id="preview" aria-labelledby="preview-title">
-<div class="dialog-head"><h2 id="preview-title"></h2><button class="ico" id="dismiss" aria-label="Return to finding"><svg><use href="#i-close"/></svg></button></div>
-<video id="excerpt" controls playsinline preload="none"></video>
-<div class="preview-foot"><button id="restart">Replay from cue</button><button id="slow" aria-pressed="false">½× speed</button><button id="inspect">Frame-by-frame review ↗</button></div>
-</dialog>
 <dialog id="evidence" aria-labelledby="dialog-title">
 <div class="dialog-head"><h2 id="dialog-title"></h2><button class="ico" id="close" aria-label="Close evidence"><svg><use href="#i-close"/></svg></button></div>
 <div id="proof-body"></div></dialog>
@@ -1034,97 +649,97 @@ const notes={
  title:'Loose wheel reported at Turn 1',short:'Turn 1 & radio',tag:'Incident',
  view:'The gun reaches the right front about 5.7 s after standstill. The live feed cuts away just before departure. Smoke appears under braking, #25 enters the gravel and Dörr reports a loose tyre on the radio.',
  limit:'Race reporting identifies the right-front wheel. Video cannot confirm nut seating, torque or what the release controller saw. Use the replay for departure.',
- section:'release',
+ check:'Align visible gun contact, completion calls, authorised jack pressure data if available and release command to one clock. For the lift, watch the nose from 13.3 to 13.6 s.',
  cues:[[12.5,'Estimated standstill'],[18.2,'Gun reaches right front'],[20.7,'Last work in live view'],[24.7,'TV clock holds at 8.9 s'],[46.6,'Braking into Turn 1'],[51.8,'Driver radio · play with sound']],
  sources:['wheel'],related:'NUR-R2-25-replay'},
 'NUR-R2-25-replay':{
  title:'Right front through departure',short:'Release replay',tag:'Replay',
- view:'The outgoing wheel comes off and the replacement goes on. A mechanic obscures the hub for part of the final gun contact. The tool clears the hub, then rises. The car starts moving afterwards.',
+ view:'The outgoing wheel comes off and the replacement goes on. A mechanic obscures the hub for part of the final gun contact. The tool comes clear and rises as the car leaves.',
  limit:'This is a broadcast replay of the same stop. A raised tool does not establish a completion signal or the actual clamping load. Use these times to find frames only.',
- section:'release',
+ check:'Compare the last tool contact with the recorded right-front completion and release decisions. Keep the replay separate from live timing.',
  cues:[[0.25,'Gun at outgoing wheel'],[1.4,'Wheel exchange'],[3.3,'Hub partly hidden'],[3.8,'Tool clears the hub'],[4.4,'Tool rises'],[4.7,'Car starts moving']],
  sources:['wheel'],related:'NUR-R2-25-live'},
 'ZAN-R2-16-stop2':{
  title:'21.9 seconds in the box',short:'Gun replacement',tag:'Delay',
  view:'Glock’s clock starts while the director follows other cars. The picture returns about 16 s into the stop. A mechanic is working at the right front. The nose drops and the car moves away.',
  limit:'The team reported a broken wheel gun and a replacement. The failure and change happen outside the visible sequence. The last corner on screen does not identify which gun failed.',
- section:'gun',
+ check:'Reconstruct the initial call, spare arrival, renewed work and recheck from pit audio and equipment records. Compare with #16’s 9.5 s first stop.',
  cues:[[1.4,'GLO clock starts'],[17.4,'Camera returns to #16'],[19.7,'Right front in view'],[22.9,'Nose drops'],[24.7,'Car rolls'],[25.3,'Clock holds at 21.9 s']],
  sources:['gun']},
 'ZAN-R2-25-stop1':{
  title:'Delayed at the right rear',short:'Right-rear delay',tag:'Delay',
  view:'The crew is still working at the right rear just before the camera switches to #69. The DRR clock settles at 9.7 s. The second stop in this race took 7.5 s on TV.',
  limit:'Dörr reported a sticking right-rear nut. The camera cannot resolve the threads or show how much of the 2.2 s difference came from that wheel.',
- section:'nut',
+ check:'Match the wheel, nut, hub and gun identifiers to the service record. Separate removal time from fitting time before changing the drill.',
  cues:[[4.4,'Close view of right rear'],[7.9,'Rear work continues'],[8.35,'Camera changes car'],[16,'DRR time on the tower']],
  sources:['nut'],related:'ZAN-R1-25'},
 'LAU-R2-25-stop2':{
  title:'Still in the box at 10.0 s',short:'Clock vs movement',tag:'Traffic',
  view:'Watch the black and orange McLaren behind #19, on the right. The DRR clock settles at 10.0 s around 11.6 s in the cut. #25 stays in the box, moves at about 14.3 s and joins the lane behind #10.',
  limit:'The roughly 2.7 s between the two pictures is a video interval. Broadcast latency, the timer trigger, traffic, any extra work and the release instruction are unresolved. Do not add it to the gap as a proven loss.',
- section:'departure',
+ check:'Compare wheel-speed onset with the jack and release traces. Chapter seven of the film magnifies the car and the DRR row together.',
  cues:[[8.9,'Find #25 behind #19'],[11.6,'DRR settles at 10.0 s'],[13.5,'#10 approaches in the lane'],[14.3,'First visible movement'],[16.8,'#25 merges behind #10'],[18.2,'Windscreen number visible']],
  related:'debrief',relatedAt:94.6},
 'NUR-R1-25':{
  title:'Saturday’s right-side sequence',short:'Saturday sequence',tag:'Reference',
  view:'Estimated standstill is at 8.0 s in the cut. The gun moves from the right rear to the right front by about 13.0 s. The car is rolling by 16.4 s, about 8.4 s after standstill.',
  limit:'The TV timer continues after departure. The 8.4 s estimate is excluded from all benchmark calculations. The moving camera limits precision.',
- section:'compare',
+ check:'Compare the front arrival with Sunday. The difference is already present before work on the front wheel begins.',
  cues:[[8,'Estimated standstill'],[10.5,'Right rear in view'],[12.4,'Moving forward'],[13,'Gun reaches right front'],[15.9,'Car lowers'],[16.4,'Car rolling'],[22,'TV clock still running']],
  related:'NUR-R2-25-live'},
 'RBR-R2-25-stop1':{
  title:'Traffic as the car comes down',short:'Traffic at release',tag:'Traffic',
  view:'After work at the front, the view switches to the rear. The car comes down as #7 passes in the fast lane. Forward motion is visible about 1.4 s after the apparent drop.',
  limit:'The passing car is visible. The release instruction and driver response are unknown. This interval may overlap the TV clock and cannot be added to the 8.5 s.',
- section:'departure',
+ check:'Use the rear view, pit release log and first wheel motion to isolate any traffic hold. Keep this interval separate from wheel-service performance.',
  cues:[[6,'Front crew at work'],[10.3,'Drop and passing traffic'],[11.7,'First forward motion'],[13,'DRR time on the tower']],
  related:'OSC-R2-16-stop2'},
 'RBR-R2-16-stop1':{
  title:'Work behind passing traffic',short:'Wide view of #16',tag:'Traffic',
  view:'Look to the left of the wide shot for #16. Other cars cross the foreground while service continues. The car is moving by about 12 s in the cut.',
  limit:'The 8.8 s graphic is readable. This angle cannot resolve gun contact, all four wheels or the release call. Glock’s longer second stop has timing evidence only.',
- section:'repeat',
+ check:'Use the wide shot for traffic context. Check the second stop against pit video before attributing the extra 2.0 s to service.',
  cues:[[6,'Find #16 on the left'],[9.3,'Late work at the car'],[12,'Forward motion'],[14,'GLO time on the tower']],
  related:'RBR-R2-25-stop1'},
 'ZAN-R1-25':{
  title:'A same-circuit reference',short:'Saturday reference',tag:'Reference',
  view:'The view follows work at the right rear before the gun moves forward. It reaches the front while the camera is still on #25. The published broadcast time is 7.5 s.',
  limit:'The feed switches before release. Saturday provides a reference for the sequence. Different conditions and camera start points limit a direct time comparison.',
- section:'nut',
+ check:'Watch the transition from rear to front beside Sunday’s first stop. Align on stationary wheels before comparing durations.',
  cues:[[3.9,'Right rear in view'],[6.8,'Movement to the front'],[7.8,'Right front in view']],
  related:'ZAN-R2-25-stop1'},
 'NOR-R2-25-stop1':{
  title:'Rear to front in one shot',short:'Rear to front',tag:'Reference',
  view:'This view follows the right-side crew through rear work, movement to the front, the front change and departure. The TV time is 7.7 s.',
  limit:'The camera follows the near side. It cannot identify the limiting corner on the far side or establish the release signal.',
- section:'compare',
+ check:'Mark the last rear contact, first front contact and tool clearance. Use the same landmarks in an overhead practice recording.',
  cues:[[5.7,'Crew at right rear'],[9,'Moving forward'],[11,'Front change'],[14.6,'Departure']]},
 'OSC-R2-25-stop1':{
  title:'A 6.8-second reference',short:'Left-side sequence',tag:'Reference',
  view:'The camera shows arrival, the left rear and the hose path from behind. #25 is moving by about 12.9 s in the clip. This stop is 0.2 s above the other cars’ median.',
  limit:'The hose is visible, but this view does not show a snag or prove that routing delayed either side.',
- section:'workshop',
+ check:'Compare the hose position and tool travel with the second stop before changing equipment layout.',
  cues:[[4,'Arrival'],[6,'Left rear'],[8,'Hose path from behind'],[12.9,'Car moving']],
  related:'OSC-R2-25-stop2'},
 'OSC-R2-25-stop2':{
  title:'Second stop in traffic',short:'Passing car',tag:'Traffic',
  view:'The wide shot shows both front crews at the car. A pink car passes in the lane. The front crews are upright by the 7.5 s reading, 0.7 s longer than the first stop.',
  limit:'This angle cannot establish whether there was a deliberate hold or which corner finished last.',
- section:'oschersleben',
+ check:'Compare service completion, release command and first motion across both stops. Record passing traffic independently.',
  cues:[[2.6,'Wide view of the box'],[6.9,'TV clock · 5.5 s'],[7.9,'TV clock · 6.5 s'],[8.9,'TV clock · 7.5 s'],[10.1,'Clock still at 7.5 s']],
  related:'OSC-R2-25-stop1'},
 'OSC-R2-16-stop2':{
  title:'Glock leaves behind traffic',short:'Exit behind traffic',tag:'Traffic',
  view:'A mechanic is still crouched at the left front when the TV clock reads 7.5 s. Traffic passes before Glock follows another car out. The 8.7 s display is 2.4 s longer than his first stop.',
  limit:'A car ahead at exit is visible. The 2.4 s difference cannot be assigned to traffic or any one crew member from this angle.',
- section:'oschersleben',
+ check:'Compare the release log with first motion on both stops. The 6.3 s first stop is a useful timing reference.',
  cues:[[3,'Arrival'],[9.4,'TV clock · 5.5 s'],[10.4,'TV clock · 6.5 s'],[11.4,'Left front · 7.5 s'],[12.6,'TV clock · 8.7 s'],[15.2,'Glock follows out']],
  related:'RBR-R2-25-stop1'},
 'SAC-R2-25-stop2':{
  title:'Both sides from the front',short:'Front-on reference',tag:'Reference',
  view:'The head-on angle shows both sides around the front of the car, the body dropping and #25 pulling away. The TV time is 7.2 s.',
  limit:'The view is useful for relative movement. The rear hubs and actual all-clear signals are hidden.',
- section:'workshop',
+ check:'Replicate this view in practice alongside an overhead camera. Compare the last person clear on each side with the drop.',
  cues:[[3,'Front-on view'],[5,'Both sides in view'],[7.8,'Car comes down'],[9,'Departure']]}
 }
 
@@ -1211,17 +826,33 @@ function showChoice(container,active){
 function drawRail(){
  const choices=data.clips.filter(c=>!c.car||!carFilter||carFilter===c.car)
  rail.innerHTML=choices.map(c=>{
-  const n=notes[c.id],label=c.car?`${c.track} · R${c.race} · Stop ${c.stop}`:'Both cars · Eight chapters'
+  const n=notes[c.id],label=c.car?`${c.track} · R${c.race} · S${c.stop}`:'Both cars · Eight chapters'
   return `<button type="button" class="tile" data-clip="${c.id}" aria-current="${current.id===c.id}" title="${n.title}"><span class="cover"><img src="${c.poster}" alt=""><span class="badge">${c.car?'#'+c.car:'FILM'}</span><span class="length">${time(c.duration)}</span></span><strong>${n.short}</strong><small>${label}</small></button>`
  }).join('')
- $('library-count').textContent=`${choices.length-1} CLIPS + FILM`
+ $('library-count').textContent=`${choices.length-1} CUTS + FILM`
  showChoice($('car-filter'),b=>b.dataset.car===carFilter)
  rail.classList.toggle('expanded',expanded)
- $('expand').textContent=expanded?'Show fewer clips':'Show all clips'
+ $('expand').textContent=expanded?'Collapse':'Show all'
  $('expand').setAttribute('aria-expanded',String(expanded))
- $('expand').hidden=choices.length<=4
+ $('left').style.display=$('right').style.display=expanded?'none':''
+ rail.scrollLeft=0
+ requestAnimationFrame(railButtons)
 }
-$('expand').onclick=()=>{expanded=!expanded;drawRail()}
+function railButtons(){
+ $('left').disabled=rail.scrollLeft<2
+ $('right').disabled=rail.scrollLeft+rail.clientWidth>=rail.scrollWidth-2
+}
+function highlight(){
+ const active=rail.querySelector('[aria-current=true]')
+ if(active&&!expanded){
+  const area=rail.getBoundingClientRect(),box=active.getBoundingClientRect()
+  if(box.left<area.left||box.right>area.right)rail.scrollLeft+=box.left-area.left
+ }
+}
+rail.addEventListener('scroll',railButtons,{passive:true})
+window.addEventListener('resize',railButtons)
+$('expand').onclick=()=>{expanded=!expanded;drawRail();highlight()}
+for(const id of ['left','right'])$(id).onclick=()=>rail.scrollBy({left:(id==='left'?-1:1)*rail.clientWidth*.87,behavior:'smooth'})
 for(const b of all('[data-car]'))b.onclick=()=>{carFilter=b.dataset.car;drawRail()}
 function selectVideo(id,at=0,scroll=true){
  const c=clip(id)
@@ -1245,6 +876,7 @@ function selectVideo(id,at=0,scroll=true){
  activeCue=-2
  if(c.car&&carFilter&&carFilter!==c.car){carFilter='';drawRail()}
  for(const t of rail.children)t.setAttribute('aria-current',String(t.dataset.clip===id))
+ highlight()
  const row=timing(c.timing)
  const meta=c.car?`#${c.car} &nbsp; / &nbsp; ${c.track} &nbsp; · &nbsp; R${c.race} &nbsp; · &nbsp; Stop ${c.stop}`:'Engineering film &nbsp; / &nbsp; 02:00 &nbsp; / &nbsp; Silent'
  $('meta').innerHTML=meta
@@ -1253,17 +885,12 @@ function selectVideo(id,at=0,scroll=true){
  main.setAttribute('aria-label',n.title)
  $('cues').innerHTML=n.cues.map(([s,label])=>`<button data-jump="${s}" title="Pause at ${time(s,2)}"><span class="cue-time">${time(s,id==='debrief'&&s%1===0?0:(Math.round(s*10)===s*10?1:2))}</span><span>${label}</span>${icon('next')}</button>`).join('')
  if(!c.car){
-  $('player-links').innerHTML=`<a href="#sync">Linked comparison ↑</a>${linked('NUR-R2-25-live','Live cut & radio',51.8)}`
+  $('player-links').innerHTML=`<a href="#compare">Linked comparison ↓</a>${linked('NUR-R2-25-live','Live cut & radio',51.8)}`
  }else{
   $('player-links').innerHTML=proof(row.id,`${row.kind==='estimate'?'≈ ':''}${sec(row.value)} s ${row.kind==='estimate'?'estimate':'on TV'}`)+ext(c.url,'DTM · '+c.start)+(n.related?linked(n.related,n.relatedAt?'Magnified view':notes[n.related].short,n.relatedAt||0):'')
  }
- $('under').innerHTML=`<div><p><b>${c.car?'Evidence limit':'Playback'}</b> ${n.limit}</p></div>`+(n.sources?`<div class="source-links">${n.sources.map(credit).join('')}</div>`:'')
- if(n.section){
-  const back=document.createElement('a')
-  back.href='#'+n.section
-  back.textContent='Review ↑ '+$(n.section).querySelector('h2,h3').textContent
-  $('player-links').append(back)
- }
+ $('under').innerHTML=`<div><p><b>${c.car?'Evidence limit':'Playback'}</b> ${n.limit}</p>${n.check?`<p><b>Check</b> ${n.check}</p>`:''}</div>`+(n.sources?`<div class="source-links">${n.sources.map(credit).join('')}</div>`:'')
+ if(id.startsWith('OSC-')&&c.stop==='2')$('player-links').insertAdjacentHTML('beforeend','<a href="#oschersleben">Compare both cars ↓</a>')
  $('format').textContent=c.car?'1080p · 60 fps':'1080p · 30 fps'
  $('save').href=c.src
  $('save').download=c.src.split('/').pop()
@@ -1275,7 +902,7 @@ function selectVideo(id,at=0,scroll=true){
   }
  }
  refresh()
- if(scroll)$('viewer').scrollIntoView({block:'start'})
+ if(scroll)$('film').scrollIntoView({block:'start'})
 }
 function refresh(){
  const t=main.currentTime||0
@@ -1317,7 +944,7 @@ for(const event of ['timeupdate','seeked','loadedmetadata','pause'])main.addEven
 main.addEventListener('play',()=>{pausePair();function tick(){refresh();if(!main.paused)requestAnimationFrame(tick)}tick()})
 main.addEventListener('error',()=>{$('view').textContent='Video unavailable. Extract the full folder from the ZIP and open index.html beside the clips folder.'})
 document.addEventListener('keydown',e=>{
- if(e.ctrlKey||e.altKey||e.metaKey||modal.open||$('preview').open||e.target.matches('input,select,textarea'))return
+ if(e.ctrlKey||e.altKey||e.metaKey||modal.open||e.target.matches('input,select,textarea'))return
  if(e.code==='Space'&&e.target===document.body&&main.getBoundingClientRect().top<innerHeight&&main.getBoundingClientRect().bottom>0){e.preventDefault();playOrPause();return}
  if(e.key===','||e.key==='.'){
   const pos=main.getBoundingClientRect()
@@ -1419,13 +1046,6 @@ $('pairs').innerHTML=pairs.map(([a,b])=>{
  const times=[a,b].map(row=>'<button class="text-btn" data-proof="'+row.id+'" aria-label="'+row.track+' stop '+row.stop+' at '+sec(row.value)+' seconds">'+sec(row.value)+'</button>').join(' → ')
  return '<div><strong>'+a.track+'</strong><span>'+times+'</span><b class="'+cls(gap)+'">'+sign(gap)+' s</b></div>'
 }).join('')
-// Restrict this comparison to races with field times in BOTH windows.
-const completePairs=pairs.filter(([a,b])=>a.gap!==null&&b.gap!==null&&b.id!=='r4-16-2')
-$('relative').innerHTML=completePairs.map(([a,b])=>{
- const change=Math.round((b.gap-a.gap)*100)/100
- const gaps=[a,b].map(row=>'<button class="text-btn" data-proof="'+row.id+'" aria-label="'+row.track+' stop '+row.stop+', '+sec(row.gap)+' seconds slower than the field median">'+sign(row.gap)+'</button>').join(' → ')
- return '<div><strong>'+a.track+'</strong><span>'+gaps+'</span><b class="'+cls(change)+'">'+sign(change)+' s</b></div>'
-}).join('')
 for(const t of tracks)$('choose-track').add(new Option(t,t))
 function carName(x){return x.car==='16'?'Glock':'Dörr'}
 function gapBar(g){
@@ -1444,8 +1064,8 @@ function drawLog(){
  if(n){
   const mid=(deltas[Math.floor((n-1)/2)]+deltas[Math.floor(n/2)])/200
   const rounded=Math.round(Math.abs(mid)*10+1e-8)/10*Math.sign(mid)
-  $('selection').innerHTML=`<span><b>${n}</b> compared</span><span><b>${deltas.filter(x=>x>0).length}</b> longer</span><span><b>${deltas.filter(x=>x<0).length}</b> quicker</span><span><b>${deltas.filter(x=>x===0).length}</b> equal</span><span>Middle difference <b>${sign(rounded)} s</b></span>`
- }else $('selection').textContent='No field times for the same pit window in this selection.'
+  $('selection').innerHTML=`<span><b>${n}</b> matched</span><span><b>${deltas.filter(x=>x>0).length}</b> longer</span><span><b>${deltas.filter(x=>x<0).length}</b> quicker</span><span><b>${deltas.filter(x=>x===0).length}</b> equal</span><span>Median gap <b>${sign(rounded)} s</b></span>`
+ }else $('selection').textContent='No same-window comparisons for this selection.'
  if(car||circuit||$('matched').checked){
   const reset=document.createElement('button')
   reset.textContent='Reset filters'
@@ -1464,7 +1084,7 @@ function drawLog(){
    <td class="extra">${has?sec(x.median)+' s':'—'}</td>
    <td class="${has?cls(x.gap):''}">${has?sign(x.gap)+' s':'<span class="none">—</span>'}</td>
    <td class="extra">${gapBar(x.gap)}</td><td>${scene}</td></tr>`
- }).join('')||'<tr><td colspan="8" class="empty">No readings for this selection. Try another circuit or include stops without a comparison.</td></tr>'
+ }).join('')||'<tr><td colspan="8" class="empty">No readings for this selection. Try another circuit or include unmatched stops.</td></tr>'
  $('row-count').textContent=`${shown.length} OF ${list.length} ENTRIES`
  $('more').style.display=list.length<=8?'none':'inline-block'
  $('more').textContent=allRows?'Show first 8':`Show all ${list.length} entries`
@@ -1485,7 +1105,7 @@ function openProof(id){
  const estimate=x.kind==='estimate'
  $('dialog-title').textContent=`${x.track} · R${x.race} · #${x.car} ${carName(x)}${x.stop!=='X'?' · Stop '+x.stop:' · Context'}`
  let explain='No comparable field table was retained for this window. This entry is excluded from the gap statistics.'
- if(g)explain=`The Dörr car took ${sec(x.value)} s. The median for the other ${x.count} cars was ${sec(x.median)} s. The difference was ${sec(x.value)} − ${sec(x.median)} = ${sign(x.gap)} s. Select a picture for full resolution.`
+ if(g)explain=`The two frames show the car’s reading and the other cars in the same window. Select either image for full resolution.`
  if(x.id==='r4-16-2')explain+=' The team reported a gun change. The failure itself is off camera.'
  if(x.id==='r4-25-1')explain+=' Dörr reported a sticking right-rear nut. The camera cuts away before departure.'
  if(x.id==='r12-25-1')explain+=' The live DRR clock shows 8.9 s. The later field graphic has no usable #25 time, so only the other cars are taken from it.'
@@ -1496,7 +1116,7 @@ function openProof(id){
  if(estimate)explain='About 8.4 s elapsed from apparent standstill to visible movement. The DRR clock continued to run after departure. The frame below shows the car leaving. This row is excluded from all comparisons.'
  const ref={'r4-16-2':'gun','r4-25-1':'nut','r12-25-1':'wheel','r3-16-X':'puncture','r5-16-X':'retirement','r1-16-1':'spinning'}[id]
  const stat=(l,v)=>`<span>${l} <b>${v}</b></span>`
- const summary=stat(estimate?'Video estimate':'TV reading',sec(x.value)+' s')+(g?stat('Other cars',x.count)+stat('Their median',sec(x.median)+' s')+stat('Difference',sign(x.gap)+' s'):'')
+ const summary=stat(estimate?'Video estimate':'TV reading',sec(x.value)+' s')+(g?stat('Others',x.count)+stat('Median',sec(x.median)+' s')+stat('Gap',sign(x.gap)+' s'):'')
  const contacts=x.clips.map(i=>linked(i,notes[i].short)).join('')+(ref?credit(ref):'')
  const stack=proofImage(x.img,estimate?'Departure frame':'Car clock · '+(x.car==='16'?'GLO':'DRR'),x.url,x.at)+(g?proofImage(g.img,'Field graphic',g.url,g.at):'')
  const crop=`<div class="enlarged" aria-label="Enlargement of the timing row"><img src="${x.img}" style="top:${(20-x.y)/40*100}%" alt="Enlarged ${carName(x)} timing row"></div>`
@@ -1520,64 +1140,6 @@ drawRail()
 drawLog()
 selectVideo('debrief',0,false)
 useSpeed(1)
-
-for(const link of all('a[href="#findings"]'))link.addEventListener('click',()=>{$('findings').open=true})
-const preview=$('preview'),excerpt=$('excerpt')
-let previewClip,previewTime
-for(const button of all('[data-watch]')){
- const c=clip(button.dataset.watch),at=Number(button.dataset.at)
- if(button.classList.contains('poster')){
-  button.innerHTML='<img loading="lazy" src="'+c.poster+'" alt=""><span>'+icon('play')+button.textContent+'<small>'+time(at,1)+'</small></span>'
- }else if(button.closest('.source-links'))button.insertAdjacentHTML('afterbegin',icon('play'))
- button.onclick=()=>{
-  main.pause()
-  pausePair()
-  previewClip=c
-  previewTime=at
-  $('preview-title').textContent=c.car?'#'+c.car+' · '+c.track+' R'+c.race+' · '+notes[c.id].short:'Pit stop debrief'
-  excerpt.src=c.src
-  excerpt.poster=c.poster
-  excerpt.currentTime=at
-  excerpt.playbackRate=1
-  $('slow').setAttribute('aria-pressed','false')
-  preview.showModal()
-  excerpt.play().catch(()=>{})
- }
-}
-$('dismiss').onclick=()=>preview.close()
-preview.addEventListener('click',event=>{
- if(event.target===preview)preview.close()
-})
-preview.addEventListener('close',()=>{
- excerpt.pause()
- excerpt.removeAttribute('src')
- excerpt.load()
-})
-$('restart').onclick=()=>{
- excerpt.currentTime=previewTime
- excerpt.play().catch(()=>{})
-}
-$('slow').onclick=()=>{
- excerpt.playbackRate=excerpt.playbackRate===1 ? .5 : 1
- $('slow').setAttribute('aria-pressed',String(excerpt.playbackRate===.5))
-}
-$('inspect').onclick=()=>{
- const position=excerpt.currentTime
- preview.close()
- selectVideo(previewClip.id,position)
- $('play').focus({preventScroll:true})
-}
-for(const car of ['25','16']){
- const rows=data.times.filter(x=>x.gap!==null&&x.car===car).sort((a,b)=>a.n-b.n||Number(a.stop)-Number(b.stop))
- const line=document.createElement('div')
- line.className='match-row'
- const cells=rows.map(x=>{
-  const label='#'+car+' · '+x.track+' R'+x.race+' · Stop '+x.stop+' · '+sign(x.gap)+' s'
-  return '<button data-proof="'+x.id+'" class="'+cls(x.gap)+'" title="'+label+'" aria-label="'+label+'"></button>'
- }).join('')
- line.innerHTML='<b>#'+car+'</b><div>'+cells+'</div><strong>'+rows.filter(x=>x.gap>0).length+' / '+rows.length+'</strong>'
- $('distribution').append(line)
-}
 
 </script>
 </body></html>

@@ -23,75 +23,6 @@ const {pathToFileURL,fileURLToPath}=require('url'),path=require('path'),fs=requi
  const posters=await p.evaluate(()=>all('#rail img').every(i=>i.complete&&i.naturalWidth>0))
  assert(posters)
  console.log('Offline report opened',ui)
- assert.equal(await p.locator('.finding').count(),4)
- assert.deepEqual(await p.locator('#relative b').allTextContents(),['+1.9 s','+1.9 s','+0.5 s'])
- assert.equal(await p.locator('#relative button').count(),6)
- assert.equal(await p.locator('#workshop a[download]').getAttribute('href'),'practice-log.csv')
- assert.deepEqual(await p.evaluate(()=>all('a[href^="#"]').filter(a=>!document.getElementById(a.hash.slice(1))).map(a=>a.hash)),[])
- assert.equal(await p.locator('.match-row button').count(),27)
- assert.equal(await p.locator('.match-row .positive').count(),23)
- for(const [width,height] of [[1920,1080],[390,844],[320,640]]){
-  await p.setViewportSize({width,height})
-  const checkFlow=await p.evaluate(()=>{
-   const stacked=(above,below)=>above.getBoundingClientRect().bottom<=below.getBoundingClientRect().top+1
-   return document.querySelector('main').clientWidth<=1000&&stacked(document.querySelector('h1'),document.querySelector('.hero h2'))&&
-    all('.finding').every(row=>stacked(row.querySelector('.assessment'),row.querySelector('.support')))&&
-    stacked($('sat'),$('sun'))&&stacked($('still25'),$('still16'))&&stacked($('viewer'),document.querySelector('.notes'))
-  })
-  assert(checkFlow,'single column at '+width)
-  const spills=await p.evaluate(()=>all('.finding *, .plan *, .observations *').filter(el=>el.clientWidth>0&&el.scrollWidth>el.clientWidth+2).map(el=>[el.closest('article,section').id,el.tagName,el.className,el.scrollWidth,el.clientWidth]))
-  assert.deepEqual(spills,[],'Finding overflow at '+width+' '+JSON.stringify(spills))
-  await p.evaluate(()=>scrollTo(0,0))
-  await p.screenshot({path:path.join(output,'opening-'+width+'.jpg')})
-  for(const section of ['pace','repeat','timings','hardware','log','distribution','pairs','relative','workshop','release']){
-   await p.locator('#'+section).evaluate(el=>el.scrollIntoView())
-   await p.screenshot({path:path.join(output,section+'-'+width+'.jpg')})
-  }
- }
- const phone=await b.newPage({offline:true,viewport:{width:375,height:812},isMobile:true,hasTouch:true,deviceScaleFactor:2,reducedMotion:'reduce'})
- await phone.goto(p.url())
- await phone.locator('#pace .match-row button').first().tap()
- await phone.waitForSelector('#evidence[open]')
- await phone.locator('#close').tap()
- await phone.locator('#hardware .poster').tap()
- await phone.waitForFunction(()=>preview.open&&excerpt.currentTime>12.2&&!excerpt.paused)
- await phone.locator('#slow').tap()
- assert.equal(await phone.evaluate(()=>excerpt.playbackRate),.5)
- await phone.locator('#dismiss').tap()
- await phone.locator('#hardware summary').tap()
- assert(await phone.locator('#hardware details').evaluate(el=>el.open))
- await phone.locator('#matched').tap()
- assert.equal(await phone.locator('#matched').isChecked(),true)
- await phone.locator('#expand').tap()
- await phone.locator('#rail .tile').last().tap()
- await phone.waitForFunction(()=>current.id===data.clips.at(-1).id&&main.readyState>=2)
- assert(await phone.evaluate(()=>document.documentElement.scrollWidth===innerWidth))
- await phone.close()
- console.log('Touch controls verified')
- if(process.argv.includes('--layout'))return
- await p.setViewportSize({width:1440,height:950})
- await click('nav a[href="#findings"]')
- assert(await p.locator('#findings').evaluate(el=>el.open))
- await click('#findings summary')
- for(const button of await p.locator('[data-watch]').all()){
-  const at=Number(await button.getAttribute('data-at'))
-  await button.click()
-  await p.waitForFunction(t=>preview.open&&excerpt.readyState>=2&&!excerpt.paused&&excerpt.currentTime>t,at)
-  assert(await p.evaluate(t=>excerpt.currentTime<t+2,at))
-  await click('#slow')
-  assert.equal(await p.evaluate(()=>excerpt.playbackRate),.5)
-  await click('#restart')
-  await p.keyboard.press('Escape')
-  await p.waitForFunction(()=>!preview.open&&excerpt.paused)
- }
- await click('#hardware .poster')
- await p.waitForFunction(()=>excerpt.currentTime>12.2)
- await click('#inspect')
- await waitMain()
- assert(await p.evaluate(()=>current.id==='NUR-R2-25-live'&&main.currentTime>=12.2))
- await click('#rail [data-clip="debrief"]')
- await waitMain()
- console.log('Finding previews and frame review verified')
  await click('#first-play')
  await p.waitForFunction(()=>main.currentTime>.13)
  await click('#play')
@@ -202,7 +133,7 @@ const {pathToFileURL,fileURLToPath}=require('url'),path=require('path'),fs=requi
  assert.equal(await p.locator('#results tr').count(),2)
  assert((await p.locator('#selection').innerText()).includes('+8.5 s'))
  await click('#selection button')
- assert((await p.locator('#selection').innerText()).includes('27 compared'))
+ assert((await p.locator('#selection').innerText()).includes('27 matched'))
  await click('#matched')
  await p.selectOption('#choose-car','')
  await p.selectOption('#choose-track','')
@@ -239,7 +170,7 @@ const {pathToFileURL,fileURLToPath}=require('url'),path=require('path'),fs=requi
   const issues=await p.evaluate(()=>{
    let result=[]
    if(document.documentElement.scrollWidth>innerWidth)result.push('page')
-   for(const e of all('.player,.transport,#log,.panel,.studio,.selects,.table-head,.top,.notes,.hero,.block,.compare-controls,.finding,.directory,.support,.paired,.rail-head,.controls,.tile,.rail,.source-links,.comparisons,.method,.table-caption,.legend,.match-row>div')){
+   for(const e of all('.player,.transport,#log,.panel,.studio,.selects,.table-head,.top,.notes,.hero,.block,.compare-controls,.actions,.stats,.rail-head,.controls')){
     if(e.scrollWidth>e.clientWidth+2)result.push([e.className,e.scrollWidth,e.clientWidth])
    }
    return result

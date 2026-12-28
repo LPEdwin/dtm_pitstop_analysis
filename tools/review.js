@@ -81,17 +81,33 @@ function showChoice(container,active){
 function drawRail(){
  const choices=data.clips.filter(c=>!c.car||!carFilter||carFilter===c.car)
  rail.innerHTML=choices.map(c=>{
-  const n=notes[c.id],label=c.car?`${c.track} · R${c.race} · Stop ${c.stop}`:'Both cars · Eight chapters'
+  const n=notes[c.id],label=c.car?`${c.track} · R${c.race} · S${c.stop}`:'Both cars · Eight chapters'
   return `<button type="button" class="tile" data-clip="${c.id}" aria-current="${current.id===c.id}" title="${n.title}"><span class="cover"><img src="${c.poster}" alt=""><span class="badge">${c.car?'#'+c.car:'FILM'}</span><span class="length">${time(c.duration)}</span></span><strong>${n.short}</strong><small>${label}</small></button>`
  }).join('')
- $('library-count').textContent=`${choices.length-1} CLIPS + FILM`
+ $('library-count').textContent=`${choices.length-1} CUTS + FILM`
  showChoice($('car-filter'),b=>b.dataset.car===carFilter)
  rail.classList.toggle('expanded',expanded)
- $('expand').textContent=expanded?'Show fewer clips':'Show all clips'
+ $('expand').textContent=expanded?'Collapse':'Show all'
  $('expand').setAttribute('aria-expanded',String(expanded))
- $('expand').hidden=choices.length<=4
+ $('left').style.display=$('right').style.display=expanded?'none':''
+ rail.scrollLeft=0
+ requestAnimationFrame(railButtons)
 }
-$('expand').onclick=()=>{expanded=!expanded;drawRail()}
+function railButtons(){
+ $('left').disabled=rail.scrollLeft<2
+ $('right').disabled=rail.scrollLeft+rail.clientWidth>=rail.scrollWidth-2
+}
+function highlight(){
+ const active=rail.querySelector('[aria-current=true]')
+ if(active&&!expanded){
+  const area=rail.getBoundingClientRect(),box=active.getBoundingClientRect()
+  if(box.left<area.left||box.right>area.right)rail.scrollLeft+=box.left-area.left
+ }
+}
+rail.addEventListener('scroll',railButtons,{passive:true})
+window.addEventListener('resize',railButtons)
+$('expand').onclick=()=>{expanded=!expanded;drawRail();highlight()}
+for(const id of ['left','right'])$(id).onclick=()=>rail.scrollBy({left:(id==='left'?-1:1)*rail.clientWidth*.87,behavior:'smooth'})
 for(const b of all('[data-car]'))b.onclick=()=>{carFilter=b.dataset.car;drawRail()}
 function selectVideo(id,at=0,scroll=true){
  const c=clip(id)
@@ -115,6 +131,7 @@ function selectVideo(id,at=0,scroll=true){
  activeCue=-2
  if(c.car&&carFilter&&carFilter!==c.car){carFilter='';drawRail()}
  for(const t of rail.children)t.setAttribute('aria-current',String(t.dataset.clip===id))
+ highlight()
  const row=timing(c.timing)
  const meta=c.car?`#${c.car} &nbsp; / &nbsp; ${c.track} &nbsp; · &nbsp; R${c.race} &nbsp; · &nbsp; Stop ${c.stop}`:'Engineering film &nbsp; / &nbsp; 02:00 &nbsp; / &nbsp; Silent'
  $('meta').innerHTML=meta
@@ -123,17 +140,12 @@ function selectVideo(id,at=0,scroll=true){
  main.setAttribute('aria-label',n.title)
  $('cues').innerHTML=n.cues.map(([s,label])=>`<button data-jump="${s}" title="Pause at ${time(s,2)}"><span class="cue-time">${time(s,id==='debrief'&&s%1===0?0:(Math.round(s*10)===s*10?1:2))}</span><span>${label}</span>${icon('next')}</button>`).join('')
  if(!c.car){
-  $('player-links').innerHTML=`<a href="#sync">Linked comparison ↑</a>${linked('NUR-R2-25-live','Live cut & radio',51.8)}`
+  $('player-links').innerHTML=`<a href="#compare">Linked comparison ↓</a>${linked('NUR-R2-25-live','Live cut & radio',51.8)}`
  }else{
   $('player-links').innerHTML=proof(row.id,`${row.kind==='estimate'?'≈ ':''}${sec(row.value)} s ${row.kind==='estimate'?'estimate':'on TV'}`)+ext(c.url,'DTM · '+c.start)+(n.related?linked(n.related,n.relatedAt?'Magnified view':notes[n.related].short,n.relatedAt||0):'')
  }
- $('under').innerHTML=`<div><p><b>${c.car?'Evidence limit':'Playback'}</b> ${n.limit}</p></div>`+(n.sources?`<div class="source-links">${n.sources.map(credit).join('')}</div>`:'')
- if(n.section){
-  const back=document.createElement('a')
-  back.href='#'+n.section
-  back.textContent='Review ↑ '+$(n.section).querySelector('h2,h3').textContent
-  $('player-links').append(back)
- }
+ $('under').innerHTML=`<div><p><b>${c.car?'Evidence limit':'Playback'}</b> ${n.limit}</p>${n.check?`<p><b>Check</b> ${n.check}</p>`:''}</div>`+(n.sources?`<div class="source-links">${n.sources.map(credit).join('')}</div>`:'')
+ if(id.startsWith('OSC-')&&c.stop==='2')$('player-links').insertAdjacentHTML('beforeend','<a href="#oschersleben">Compare both cars ↓</a>')
  $('format').textContent=c.car?'1080p · 60 fps':'1080p · 30 fps'
  $('save').href=c.src
  $('save').download=c.src.split('/').pop()
@@ -145,7 +157,7 @@ function selectVideo(id,at=0,scroll=true){
   }
  }
  refresh()
- if(scroll)$('viewer').scrollIntoView({block:'start'})
+ if(scroll)$('film').scrollIntoView({block:'start'})
 }
 function refresh(){
  const t=main.currentTime||0
@@ -187,7 +199,7 @@ for(const event of ['timeupdate','seeked','loadedmetadata','pause'])main.addEven
 main.addEventListener('play',()=>{pausePair();function tick(){refresh();if(!main.paused)requestAnimationFrame(tick)}tick()})
 main.addEventListener('error',()=>{$('view').textContent='Video unavailable. Extract the full folder from the ZIP and open index.html beside the clips folder.'})
 document.addEventListener('keydown',e=>{
- if(e.ctrlKey||e.altKey||e.metaKey||modal.open||$('preview').open||e.target.matches('input,select,textarea'))return
+ if(e.ctrlKey||e.altKey||e.metaKey||modal.open||e.target.matches('input,select,textarea'))return
  if(e.code==='Space'&&e.target===document.body&&main.getBoundingClientRect().top<innerHeight&&main.getBoundingClientRect().bottom>0){e.preventDefault();playOrPause();return}
  if(e.key===','||e.key==='.'){
   const pos=main.getBoundingClientRect()
