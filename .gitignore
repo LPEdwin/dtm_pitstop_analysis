@@ -1,7 +1,7 @@
-# Race footage, rendered clips and offline review bundles
+# Keep the full races and ZIP local. The report needs the debrief and MP4 clips.
 /replays/
-/clips/
-/Pit-stop-debrief.mp4
+/clips/*
+!/clips/*.mp4
 /*-review.zip
 *.part
 *.ytdl
