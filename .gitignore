@@ -1,0 +1,36 @@
+# Race footage, rendered clips and offline review bundles
+/replays/
+/clips/
+/Pit-stop-debrief.mp4
+/*-review.zip
+*.part
+*.ytdl
+
+# The report uses the full-resolution JPEGs, not the screening PNGs.
+/timing/*.png
+
+# Scratch files, downloads and extracted bundles. Keep analysis scripts,
+# source metadata, timing templates and browser tests.
+/work/*
+!/work/*.py
+!/work/streams.txt
+!/work/dr.png
+!/work/gl.png
+!/work/times.png
+!/work/test/
+
+# Local Python and Node environments
+/.deps/
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/
+.pytest_cache/
+
+# Local configuration and OS metadata
+.env
+.env.*
+!.env.example
+Thumbs.db
+Desktop.ini
+.DS_Store

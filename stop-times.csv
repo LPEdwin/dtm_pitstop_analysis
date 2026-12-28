@@ -1,0 +1,42 @@
+﻿round,circuit,race,car,driver,stop,basis,duration_s,other_cars_n,median_others_s,delta_to_median_s,broadcast_at,source,proof,field_proof,clip
+1,Red Bull Ring,1,16,Timo Glock,1,TV graphic,7.2,17,7.7,-0.5,00:44:04,https://www.youtube.com/watch?v=HSAN8KrhsVA&t=2644s,timing/r1-16-1.jpg,stills/grid-r1_3412.jpg,
+1,Red Bull Ring,2,25,Ben Dörr,1,TV graphic,8.5,19,7.1,1.4,00:39:45,https://www.youtube.com/watch?v=A0c6vEDiPwc&t=2385s,timing/r2-25-1.jpg,stills/grid-r2_2818.jpg,clips/RBR-R2-25-stop1.mp4
+1,Red Bull Ring,2,25,Ben Dörr,2,TV graphic,8.2,19,7.2,1.0,01:02:42,https://www.youtube.com/watch?v=A0c6vEDiPwc&t=3762s,timing/r2-25-2.jpg,stills/grid-r2_4186.jpg,
+1,Red Bull Ring,2,16,Timo Glock,1,TV graphic,8.8,19,7.1,1.7,00:34:00,https://www.youtube.com/watch?v=A0c6vEDiPwc&t=2040s,timing/r2-16-1.jpg,stills/grid-r2_2818.jpg,clips/RBR-R2-16-stop1.mp4
+1,Red Bull Ring,2,16,Timo Glock,2,TV graphic,10.8,19,7.2,3.6,01:04:28,https://www.youtube.com/watch?v=A0c6vEDiPwc&t=3868s,timing/r2-16-2.jpg,stills/grid-r2_4186.jpg,
+2,Zandvoort,1,25,Ben Dörr,1,TV graphic,7.5,,,,00:43:59,https://www.youtube.com/watch?v=JkwB-3eHKQE&t=2639s,timing/r3-25-1.jpg,,clips/ZAN-R1-25.mp4
+2,Zandvoort,1,16,Timo Glock,,separate context,8.4,,,,00:46:35,https://www.youtube.com/watch?v=JkwB-3eHKQE&t=2795s,timing/r3-16-X.jpg,,
+2,Zandvoort,2,25,Ben Dörr,1,TV graphic,9.7,19,7.4,2.3,00:41:16,https://www.youtube.com/watch?v=6K8PFMLg7r4&t=2476s,timing/r4-25-1.jpg,stills/grid-r4_2712.jpg,clips/ZAN-R2-25-stop1.mp4
+2,Zandvoort,2,25,Ben Dörr,2,TV graphic,7.5,16,7.0,0.5,01:08:39,https://www.youtube.com/watch?v=6K8PFMLg7r4&t=4119s,timing/r4-25-2.jpg,stills/grid-r4_4249.jpg,
+2,Zandvoort,2,16,Timo Glock,1,TV graphic,9.5,19,7.4,2.1,00:43:13,https://www.youtube.com/watch?v=6K8PFMLg7r4&t=2593s,timing/r4-16-1.jpg,stills/grid-r4_2712.jpg,
+2,Zandvoort,2,16,Timo Glock,2,TV graphic,21.9,16,7.0,14.9,01:05:33,https://www.youtube.com/watch?v=6K8PFMLg7r4&t=3933s,timing/r4-16-2.jpg,stills/grid-r4_4249.jpg,clips/ZAN-R2-16-stop2.mp4
+3,Lausitzring,1,25,Ben Dörr,1,TV graphic,7.5,,,,00:52:53,https://www.youtube.com/watch?v=nORX24Mh4B8&t=3173s,timing/r5-25-1.jpg,,
+3,Lausitzring,1,16,Timo Glock,,separate context,7.2,,,,00:48:48,https://www.youtube.com/watch?v=nORX24Mh4B8&t=2928s,timing/r5-16-X.jpg,,
+3,Lausitzring,2,25,Ben Dörr,1,TV graphic,6.8,19,7.0,-0.2,00:37:25,https://www.youtube.com/watch?v=AT1zxKiPSGY&t=2245s,timing/r6-25-1.jpg,stills/grid-r6_2722.jpg,
+3,Lausitzring,2,25,Ben Dörr,2,TV graphic,10.0,17,7.0,3.0,01:02:47,https://www.youtube.com/watch?v=AT1zxKiPSGY&t=3767s,timing/r6-25-2.jpg,stills/grid-r6_4201.jpg,clips/LAU-R2-25-stop2.mp4
+3,Lausitzring,2,16,Timo Glock,1,TV graphic,7.4,19,7.0,0.4,00:38:56,https://www.youtube.com/watch?v=AT1zxKiPSGY&t=2336s,timing/r6-16-1.jpg,stills/grid-r6_2722.jpg,
+3,Lausitzring,2,16,Timo Glock,2,TV graphic,9.3,17,7.0,2.3,01:04:12,https://www.youtube.com/watch?v=AT1zxKiPSGY&t=3852s,timing/r6-16-2.jpg,stills/grid-r6_4201.jpg,
+4,Norisring,1,25,Ben Dörr,1,TV graphic,7.2,,,,00:50:25,https://www.youtube.com/watch?v=ncRJ8QY1ku4&t=3025s,timing/r7-25-1.jpg,,
+4,Norisring,1,16,Timo Glock,1,TV graphic,7.3,,,,00:56:11,https://www.youtube.com/watch?v=ncRJ8QY1ku4&t=3371s,timing/r7-16-1.jpg,,
+4,Norisring,2,25,Ben Dörr,1,TV graphic,7.7,16,7.15,0.55,01:10:35,https://www.youtube.com/watch?v=wyOFWYWqIOk&t=4235s,timing/r8-25-1.jpg,stills/grid-r8_4549.jpg,clips/NOR-R2-25-stop1.mp4
+4,Norisring,2,25,Ben Dörr,2,TV graphic,7.6,,,,01:29:07,https://www.youtube.com/watch?v=wyOFWYWqIOk&t=5347s,timing/r8-25-2.jpg,,
+5,Oschersleben,1,16,Timo Glock,1,TV graphic,7.6,,,,00:38:50,https://www.youtube.com/watch?v=jYceoFDB2cM&t=2330s,timing/r9-16-1.jpg,,
+5,Oschersleben,2,25,Ben Dörr,1,TV graphic,6.8,17,6.6,0.2,00:35:14,https://www.youtube.com/watch?v=Jn2qFNSgMZU&t=2114s,timing/r10-25-1.jpg,stills/grid-r10_2818.jpg,clips/OSC-R2-25-stop1.mp4
+5,Oschersleben,2,25,Ben Dörr,2,TV graphic,7.5,,,,01:01:52,https://www.youtube.com/watch?v=Jn2qFNSgMZU&t=3712s,timing/r10-25-2.jpg,,clips/OSC-R2-25-stop2.mp4
+5,Oschersleben,2,16,Timo Glock,1,TV graphic,6.3,17,6.6,-0.3,00:36:38,https://www.youtube.com/watch?v=Jn2qFNSgMZU&t=2198s,timing/r10-16-1.jpg,stills/grid-r10_2818.jpg,
+5,Oschersleben,2,16,Timo Glock,2,TV graphic,8.7,,,,01:03:18,https://www.youtube.com/watch?v=Jn2qFNSgMZU&t=3798s,timing/r10-16-2.jpg,,clips/OSC-R2-16-stop2.mp4
+6,Nürburgring,1,25,Ben Dörr,1,video estimate only,8.4,,,,00:41:33,https://www.youtube.com/watch?v=lt14_IQ4Ai0&t=2493s,timing/r11-25-1.jpg,,clips/NUR-R1-25.mp4
+6,Nürburgring,2,25,Ben Dörr,1,TV graphic,8.9,14,6.85,2.05,00:54:45,https://www.youtube.com/watch?v=DuyAZWdBoLs&t=3285s,timing/r12-25-1.jpg,stills/grid-r12_3517.jpg,clips/NUR-R2-25-live.mp4 | clips/NUR-R2-25-replay.mp4
+6,Nürburgring,2,16,Timo Glock,1,TV graphic,7.2,14,6.85,0.35,00:53:36,https://www.youtube.com/watch?v=DuyAZWdBoLs&t=3216s,timing/r12-16-1.jpg,stills/grid-r12_3517.jpg,
+6,Nürburgring,2,16,Timo Glock,2,TV graphic,7.9,,,,01:11:20,https://www.youtube.com/watch?v=DuyAZWdBoLs&t=4280s,timing/r12-16-2.jpg,,
+7,Sachsenring,1,25,Ben Dörr,1,TV graphic,6.9,17,6.5,0.4,00:39:52,https://www.youtube.com/watch?v=XhjM0USrcf0&t=2392s,timing/r13-25-1.jpg,stills/grid-r13_3067.jpg,
+7,Sachsenring,2,25,Ben Dörr,1,TV graphic,6.7,17,6.4,0.3,00:55:03,https://www.youtube.com/watch?v=6ZaHRP2BHd8&t=3303s,timing/r14-25-1.jpg,stills/grid-r14_3303.jpg,
+7,Sachsenring,2,25,Ben Dörr,2,TV graphic,7.2,,,,01:15:57,https://www.youtube.com/watch?v=6ZaHRP2BHd8&t=4557s,timing/r14-25-2.jpg,,clips/SAC-R2-25-stop2.mp4
+7,Sachsenring,2,16,Timo Glock,1,TV graphic,7.3,17,6.4,0.9,00:43:07,https://www.youtube.com/watch?v=6ZaHRP2BHd8&t=2587s,timing/r14-16-1.jpg,stills/grid-r14_3303.jpg,
+7,Sachsenring,2,16,Timo Glock,2,TV graphic,6.9,,,,01:12:36,https://www.youtube.com/watch?v=6ZaHRP2BHd8&t=4356s,timing/r14-16-2.jpg,,
+8,Hockenheimring,1,25,Ben Dörr,1,TV graphic,9.2,18,6.9,2.3,01:23:42,https://www.youtube.com/watch?v=wqtC7KJ_0PI&t=5022s,timing/r15-25-1.jpg,stills/grid-r15_6046.jpg,
+8,Hockenheimring,1,16,Timo Glock,1,TV graphic,7.8,18,6.9,0.9,01:25:10,https://www.youtube.com/watch?v=wqtC7KJ_0PI&t=5110s,timing/r15-16-1.jpg,stills/grid-r15_6046.jpg,
+8,Hockenheimring,2,25,Ben Dörr,1,TV graphic,6.8,17,6.7,0.1,00:59:43,https://www.youtube.com/watch?v=-LR3GRQrFjg&t=3583s,timing/r16-25-1.jpg,stills/grid-r16_4144.jpg,
+8,Hockenheimring,2,25,Ben Dörr,2,TV graphic,6.9,17,6.9,0.0,01:26:49,https://www.youtube.com/watch?v=-LR3GRQrFjg&t=5209s,timing/r16-25-2.jpg,stills/grid-r16_5332.jpg,
+8,Hockenheimring,2,16,Timo Glock,1,TV graphic,7.2,17,6.7,0.5,00:53:17,https://www.youtube.com/watch?v=-LR3GRQrFjg&t=3197s,timing/r16-16-1.jpg,stills/grid-r16_4144.jpg,
+8,Hockenheimring,2,16,Timo Glock,2,TV graphic,7.9,17,6.9,1.0,01:23:52,https://www.youtube.com/watch?v=-LR3GRQrFjg&t=5032s,timing/r16-16-2.jpg,stills/grid-r16_5332.jpg,
