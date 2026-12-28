@@ -1,0 +1,15 @@
+﻿clip,circuit,race,car,driver,stop,view,broadcast_in,broadcast_out,length_s,source
+clips/NUR-R2-25-live.mp4,Nürburgring,2,25,Ben Dörr,1,live,00:54:15,00:55:16,61.0,https://www.youtube.com/watch?v=DuyAZWdBoLs&t=3255s
+clips/NUR-R2-25-replay.mp4,Nürburgring,2,25,Ben Dörr,1,replay,00:57:21.2,00:57:44,22.8,https://www.youtube.com/watch?v=DuyAZWdBoLs&t=3441s
+clips/ZAN-R2-16-stop2.mp4,Zandvoort,2,16,Timo Glock,2,live,01:05:08,01:05:36,28.0,https://www.youtube.com/watch?v=6K8PFMLg7r4&t=3908s
+clips/ZAN-R2-25-stop1.mp4,Zandvoort,2,25,Ben Dörr,1,live,00:41:00,00:41:18,18.0,https://www.youtube.com/watch?v=6K8PFMLg7r4&t=2460s
+clips/LAU-R2-25-stop2.mp4,Lausitzring,2,25,Ben Dörr,2,live,01:02:32,01:02:54,22.0,https://www.youtube.com/watch?v=AT1zxKiPSGY&t=3752s
+clips/NUR-R1-25.mp4,Nürburgring,1,25,Ben Dörr,1,live,00:41:16,00:41:41,25.0,https://www.youtube.com/watch?v=lt14_IQ4Ai0&t=2476s
+clips/RBR-R2-25-stop1.mp4,Red Bull Ring,2,25,Ben Dörr,1,live,00:39:32,00:39:48,16.0,https://www.youtube.com/watch?v=A0c6vEDiPwc&t=2372s
+clips/RBR-R2-16-stop1.mp4,Red Bull Ring,2,16,Timo Glock,1,live,00:33:46,00:34:01,15.0,https://www.youtube.com/watch?v=A0c6vEDiPwc&t=2026s
+clips/ZAN-R1-25.mp4,Zandvoort,1,25,Ben Dörr,1,live,00:43:42,00:43:58,16.0,https://www.youtube.com/watch?v=JkwB-3eHKQE&t=2622s
+clips/NOR-R2-25-stop1.mp4,Norisring,2,25,Ben Dörr,1,live,01:10:15,01:10:34,19.0,https://www.youtube.com/watch?v=wyOFWYWqIOk&t=4215s
+clips/OSC-R2-25-stop1.mp4,Oschersleben,2,25,Ben Dörr,1,live,00:34:56,00:35:12,16.0,https://www.youtube.com/watch?v=Jn2qFNSgMZU&t=2096s
+clips/OSC-R2-25-stop2.mp4,Oschersleben,2,25,Ben Dörr,2,live,01:01:38,01:01:51,13.0,https://www.youtube.com/watch?v=Jn2qFNSgMZU&t=3698s
+clips/OSC-R2-16-stop2.mp4,Oschersleben,2,16,Timo Glock,2,live,01:03:00,01:03:18,18.0,https://www.youtube.com/watch?v=Jn2qFNSgMZU&t=3780s
+clips/SAC-R2-25-stop2.mp4,Sachsenring,2,25,Ben Dörr,2,live,01:15:48,01:16:00,12.0,https://www.youtube.com/watch?v=6ZaHRP2BHd8&t=4548s

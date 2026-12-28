@@ -1,0 +1,16 @@
+﻿round,circuit,race,stop,others_n,median_s,other_times_s_in_graphic_order,broadcast_at,source,proof
+1,Red Bull Ring,1,1,17,7.7,6.9 | 7.3 | 8.4 | 11.7 | 7.7 | 6.4 | 7.4 | 8.7 | 12.1 | 8.6 | 7.6 | 5.9 | 7.9 | 6.2 | 7.7 | 8.3 | 7.2,00:56:52,https://www.youtube.com/watch?v=HSAN8KrhsVA&t=3412s,stills/grid-r1_3412.jpg
+1,Red Bull Ring,2,1,19,7.1,6.9 | 6.4 | 6.9 | 7.4 | 7.2 | 7.5 | 6.9 | 8.8 | 8.3 | 7.0 | 6.7 | 6.1 | 7.6 | 7.0 | 6.9 | 7.5 | 7.1 | 11.3 | 11.9,00:46:58,https://www.youtube.com/watch?v=A0c6vEDiPwc&t=2818s,stills/grid-r2_2818.jpg
+1,Red Bull Ring,2,2,19,7.2,7.4 | 6.8 | 6.9 | 6.6 | 6.6 | 7.2 | 8.6 | 7.0 | 6.4 | 8.8 | 7.2 | 6.7 | 6.1 | 6.3 | 9.4 | 8.3 | 9.0 | 9.3 | 9.0,01:09:46,https://www.youtube.com/watch?v=A0c6vEDiPwc&t=4186s,stills/grid-r2_4186.jpg
+2,Zandvoort,2,1,19,7.4,6.7 | 7.7 | 7.2 | 6.6 | 7.7 | 7.7 | 6.3 | 9.6 | 7.4 | 6.3 | 14.5 | 7.5 | 13.8 | 8.2 | 7.6 | 7.3 | 7.0 | 7.4 | 4.0,00:45:12,https://www.youtube.com/watch?v=6K8PFMLg7r4&t=2712s,stills/grid-r4_2712.jpg
+2,Zandvoort,2,2,16,7,6.7 | 5.9 | 7.5 | 6.4 | 7.3 | 7.0 | 6.1 | 6.9 | 8.0 | 6.6 | 7.5 | 7.8 | 7.4 | 7.0 | 6.5 | 9.0,01:10:49,https://www.youtube.com/watch?v=6K8PFMLg7r4&t=4249s,stills/grid-r4_4249.jpg
+3,Lausitzring,2,1,19,7,7.1 | 9.3 | 6.7 | 8.3 | 7.7 | 6.9 | 6.4 | 6.3 | 6.5 | 7.1 | 7.0 | 6.7 | 7.0 | 6.2 | 7.4 | 7.8 | 7.4 | 7.9 | 6.5,00:45:22,https://www.youtube.com/watch?v=AT1zxKiPSGY&t=2722s,stills/grid-r6_2722.jpg
+3,Lausitzring,2,2,17,7,7.0 | 6.8 | 7.2 | 8.2 | 8.0 | 9.1 | 7.9 | 6.4 | 6.7 | 7.0 | 6.9 | 6.3 | 6.7 | 7.8 | 6.8 | 6.9 | 7.1,01:10:01,https://www.youtube.com/watch?v=AT1zxKiPSGY&t=4201s,stills/grid-r6_4201.jpg
+4,Norisring,2,1,16,7.15,6.8 | 8.5 | 6.7 | 9.0 | 7.4 | 7.5 | 6.8 | 7.3 | 7.4 | 6.5 | 6.7 | 7.2 | 6.9 | 7.1 | 7.5 | 6.6,01:15:49,https://www.youtube.com/watch?v=wyOFWYWqIOk&t=4549s,stills/grid-r8_4549.jpg
+5,Oschersleben,2,1,17,6.6,7.0 | 9.2 | 6.5 | 9.4 | 6.2 | 7.0 | 6.6 | 6.1 | 7.2 | 6.5 | 6.6 | 6.1 | 6.3 | 8.2 | 6.6 | 6.1 | 6.8,00:46:58,https://www.youtube.com/watch?v=Jn2qFNSgMZU&t=2818s,stills/grid-r10_2818.jpg
+6,Nürburgring,2,1,14,6.85,6.7 | 6.6 | 6.7 | 6.8 | 6.9 | 7.2 | 6.6 | 6.7 | 7.1 | 24.8 | 7.4 | 7.3 | 7.1 | 6.2,00:58:37,https://www.youtube.com/watch?v=DuyAZWdBoLs&t=3517s,stills/grid-r12_3517.jpg
+7,Sachsenring,1,1,17,6.5,7.0 | 6.5 | 6.5 | 5.5 | 6.6 | 6.5 | 6.2 | 6.9 | 6.2 | 6.9 | 6.1 | 6.2 | 5.5 | 7.7 | 7.0 | 8.6 | 6.8,00:51:07,https://www.youtube.com/watch?v=XhjM0USrcf0&t=3067s,stills/grid-r13_3067.jpg
+7,Sachsenring,2,1,17,6.4,6.2 | 6.0 | 6.4 | 6.6 | 6.3 | 5.9 | 7.1 | 5.8 | 6.2 | 5.6 | 6.4 | 7.6 | 10.8 | 7.3 | 9.7 | 8.7 | 9.8,00:55:03,https://www.youtube.com/watch?v=6ZaHRP2BHd8&t=3303s,stills/grid-r14_3303.jpg
+8,Hockenheimring,1,1,18,6.9,6.2 | 8.4 | 7.2 | 16.4 | 6.6 | 7.4 | 6.9 | 6.0 | 7.0 | 6.9 | 7.2 | 5.9 | 6.7 | 6.4 | 6.6 | 7.6 | 10.5 | 5.8,01:40:46,https://www.youtube.com/watch?v=wqtC7KJ_0PI&t=6046s,stills/grid-r15_6046.jpg
+8,Hockenheimring,2,1,17,6.7,6.7 | 7.9 | 6.7 | 6.5 | 6.6 | 6.3 | 7.2 | 7.0 | 6.5 | 9.3 | 6.8 | 7.2 | 6.6 | 10.4 | 6.6 | 8.2 | 5.9,01:09:04,https://www.youtube.com/watch?v=-LR3GRQrFjg&t=4144s,stills/grid-r16_4144.jpg
+8,Hockenheimring,2,2,17,6.9,7.2 | 6.8 | 7.0 | 6.3 | 6.8 | 7.9 | 8.5 | 6.9 | 7.3 | 7.6 | 7.6 | 5.8 | 6.2 | 6.0 | 7.3 | 6.6 | 5.7,01:28:52,https://www.youtube.com/watch?v=-LR3GRQrFjg&t=5332s,stills/grid-r16_5332.jpg

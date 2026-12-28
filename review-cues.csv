@@ -1,0 +1,78 @@
+﻿file,mark,label,clip_seconds,clip_time,broadcast_time,broadcast_url,car,circuit,race,stop,view
+Pit-stop-debrief.mp4,1,Right side · Saturday vs Sunday,0,00:00:00.00,,,,Season debrief,,,Debrief
+Pit-stop-debrief.mp4,2,Right front · release replay,20,00:00:20.00,,,,Season debrief,,,Debrief
+Pit-stop-debrief.mp4,3,Turn 1 · after the stop,36,00:00:36.00,,,,Season debrief,,,Debrief
+Pit-stop-debrief.mp4,4,Zandvoort · #25 right rear,50,00:00:50.00,,,,Season debrief,,,Debrief
+Pit-stop-debrief.mp4,5,Zandvoort · #16 long stop,65.6,00:01:05.60,,,,Season debrief,,,Debrief
+Pit-stop-debrief.mp4,6,Spielberg · passing traffic,81.6,00:01:21.60,,,,Season debrief,,,Debrief
+Pit-stop-debrief.mp4,7,Lausitzring · clock vs movement,94.6,00:01:34.60,,,,Season debrief,,,Debrief
+Pit-stop-debrief.mp4,8,Oschersleben · left front,106.6,00:01:46.60,,,,Season debrief,,,Debrief
+clips/NUR-R2-25-live.mp4,1,Estimated standstill,12.5,00:00:12.50,00:54:27.50,https://www.youtube.com/watch?v=DuyAZWdBoLs&t=3267s,25,Nürburgring,2,1,Incident
+clips/NUR-R2-25-live.mp4,2,Gun reaches right front,18.2,00:00:18.20,00:54:33.20,https://www.youtube.com/watch?v=DuyAZWdBoLs&t=3273s,25,Nürburgring,2,1,Incident
+clips/NUR-R2-25-live.mp4,3,Last work in live view,20.7,00:00:20.70,00:54:35.70,https://www.youtube.com/watch?v=DuyAZWdBoLs&t=3275s,25,Nürburgring,2,1,Incident
+clips/NUR-R2-25-live.mp4,4,TV clock holds at 8.9 s,24.7,00:00:24.70,00:54:39.70,https://www.youtube.com/watch?v=DuyAZWdBoLs&t=3279s,25,Nürburgring,2,1,Incident
+clips/NUR-R2-25-live.mp4,5,Braking into Turn 1,46.6,00:00:46.60,00:55:01.60,https://www.youtube.com/watch?v=DuyAZWdBoLs&t=3301s,25,Nürburgring,2,1,Incident
+clips/NUR-R2-25-live.mp4,6,Driver radio · play with sound,51.8,00:00:51.80,00:55:06.80,https://www.youtube.com/watch?v=DuyAZWdBoLs&t=3306s,25,Nürburgring,2,1,Incident
+clips/NUR-R2-25-replay.mp4,1,Gun at outgoing wheel,0.25,00:00:00.25,00:57:21.45,https://www.youtube.com/watch?v=DuyAZWdBoLs&t=3441s,25,Nürburgring,2,1,Replay
+clips/NUR-R2-25-replay.mp4,2,Wheel exchange,1.4,00:00:01.40,00:57:22.60,https://www.youtube.com/watch?v=DuyAZWdBoLs&t=3442s,25,Nürburgring,2,1,Replay
+clips/NUR-R2-25-replay.mp4,3,Hub partly hidden,3.3,00:00:03.30,00:57:24.50,https://www.youtube.com/watch?v=DuyAZWdBoLs&t=3444s,25,Nürburgring,2,1,Replay
+clips/NUR-R2-25-replay.mp4,4,Tool clears the hub,3.8,00:00:03.80,00:57:25.00,https://www.youtube.com/watch?v=DuyAZWdBoLs&t=3445s,25,Nürburgring,2,1,Replay
+clips/NUR-R2-25-replay.mp4,5,Tool rises,4.4,00:00:04.40,00:57:25.60,https://www.youtube.com/watch?v=DuyAZWdBoLs&t=3445s,25,Nürburgring,2,1,Replay
+clips/NUR-R2-25-replay.mp4,6,Car starts moving,4.7,00:00:04.70,00:57:25.90,https://www.youtube.com/watch?v=DuyAZWdBoLs&t=3445s,25,Nürburgring,2,1,Replay
+clips/ZAN-R2-16-stop2.mp4,1,GLO clock starts,1.4,00:00:01.40,01:05:09.40,https://www.youtube.com/watch?v=6K8PFMLg7r4&t=3909s,16,Zandvoort,2,2,Delay
+clips/ZAN-R2-16-stop2.mp4,2,Camera returns to #16,17.4,00:00:17.40,01:05:25.40,https://www.youtube.com/watch?v=6K8PFMLg7r4&t=3925s,16,Zandvoort,2,2,Delay
+clips/ZAN-R2-16-stop2.mp4,3,Right front in view,19.7,00:00:19.70,01:05:27.70,https://www.youtube.com/watch?v=6K8PFMLg7r4&t=3927s,16,Zandvoort,2,2,Delay
+clips/ZAN-R2-16-stop2.mp4,4,Nose drops,22.9,00:00:22.90,01:05:30.90,https://www.youtube.com/watch?v=6K8PFMLg7r4&t=3930s,16,Zandvoort,2,2,Delay
+clips/ZAN-R2-16-stop2.mp4,5,Car rolls,24.7,00:00:24.70,01:05:32.70,https://www.youtube.com/watch?v=6K8PFMLg7r4&t=3932s,16,Zandvoort,2,2,Delay
+clips/ZAN-R2-16-stop2.mp4,6,Clock holds at 21.9 s,25.3,00:00:25.30,01:05:33.30,https://www.youtube.com/watch?v=6K8PFMLg7r4&t=3933s,16,Zandvoort,2,2,Delay
+clips/ZAN-R2-25-stop1.mp4,1,Close view of right rear,4.4,00:00:04.40,00:41:04.40,https://www.youtube.com/watch?v=6K8PFMLg7r4&t=2464s,25,Zandvoort,2,1,Delay
+clips/ZAN-R2-25-stop1.mp4,2,Rear work continues,7.9,00:00:07.90,00:41:07.90,https://www.youtube.com/watch?v=6K8PFMLg7r4&t=2467s,25,Zandvoort,2,1,Delay
+clips/ZAN-R2-25-stop1.mp4,3,Camera changes car,8.35,00:00:08.35,00:41:08.35,https://www.youtube.com/watch?v=6K8PFMLg7r4&t=2468s,25,Zandvoort,2,1,Delay
+clips/ZAN-R2-25-stop1.mp4,4,DRR time on the tower,16,00:00:16.00,00:41:16.00,https://www.youtube.com/watch?v=6K8PFMLg7r4&t=2476s,25,Zandvoort,2,1,Delay
+clips/LAU-R2-25-stop2.mp4,1,Find #25 behind #19,8.9,00:00:08.90,01:02:40.90,https://www.youtube.com/watch?v=AT1zxKiPSGY&t=3760s,25,Lausitzring,2,2,Traffic
+clips/LAU-R2-25-stop2.mp4,2,DRR settles at 10.0 s,11.6,00:00:11.60,01:02:43.60,https://www.youtube.com/watch?v=AT1zxKiPSGY&t=3763s,25,Lausitzring,2,2,Traffic
+clips/LAU-R2-25-stop2.mp4,3,#10 approaches in the lane,13.5,00:00:13.50,01:02:45.50,https://www.youtube.com/watch?v=AT1zxKiPSGY&t=3765s,25,Lausitzring,2,2,Traffic
+clips/LAU-R2-25-stop2.mp4,4,First visible movement,14.3,00:00:14.30,01:02:46.30,https://www.youtube.com/watch?v=AT1zxKiPSGY&t=3766s,25,Lausitzring,2,2,Traffic
+clips/LAU-R2-25-stop2.mp4,5,#25 merges behind #10,16.8,00:00:16.80,01:02:48.80,https://www.youtube.com/watch?v=AT1zxKiPSGY&t=3768s,25,Lausitzring,2,2,Traffic
+clips/LAU-R2-25-stop2.mp4,6,Windscreen number visible,18.2,00:00:18.20,01:02:50.20,https://www.youtube.com/watch?v=AT1zxKiPSGY&t=3770s,25,Lausitzring,2,2,Traffic
+clips/NUR-R1-25.mp4,1,Estimated standstill,8,00:00:08.00,00:41:24.00,https://www.youtube.com/watch?v=lt14_IQ4Ai0&t=2484s,25,Nürburgring,1,1,Reference
+clips/NUR-R1-25.mp4,2,Right rear in view,10.5,00:00:10.50,00:41:26.50,https://www.youtube.com/watch?v=lt14_IQ4Ai0&t=2486s,25,Nürburgring,1,1,Reference
+clips/NUR-R1-25.mp4,3,Moving forward,12.4,00:00:12.40,00:41:28.40,https://www.youtube.com/watch?v=lt14_IQ4Ai0&t=2488s,25,Nürburgring,1,1,Reference
+clips/NUR-R1-25.mp4,4,Gun reaches right front,13,00:00:13.00,00:41:29.00,https://www.youtube.com/watch?v=lt14_IQ4Ai0&t=2489s,25,Nürburgring,1,1,Reference
+clips/NUR-R1-25.mp4,5,Car lowers,15.9,00:00:15.90,00:41:31.90,https://www.youtube.com/watch?v=lt14_IQ4Ai0&t=2491s,25,Nürburgring,1,1,Reference
+clips/NUR-R1-25.mp4,6,Car rolling,16.4,00:00:16.40,00:41:32.40,https://www.youtube.com/watch?v=lt14_IQ4Ai0&t=2492s,25,Nürburgring,1,1,Reference
+clips/NUR-R1-25.mp4,7,TV clock still running,22,00:00:22.00,00:41:38.00,https://www.youtube.com/watch?v=lt14_IQ4Ai0&t=2498s,25,Nürburgring,1,1,Reference
+clips/RBR-R2-25-stop1.mp4,1,Front crew at work,6,00:00:06.00,00:39:38.00,https://www.youtube.com/watch?v=A0c6vEDiPwc&t=2378s,25,Red Bull Ring,2,1,Traffic
+clips/RBR-R2-25-stop1.mp4,2,Drop and passing traffic,10.3,00:00:10.30,00:39:42.30,https://www.youtube.com/watch?v=A0c6vEDiPwc&t=2382s,25,Red Bull Ring,2,1,Traffic
+clips/RBR-R2-25-stop1.mp4,3,First forward motion,11.7,00:00:11.70,00:39:43.70,https://www.youtube.com/watch?v=A0c6vEDiPwc&t=2383s,25,Red Bull Ring,2,1,Traffic
+clips/RBR-R2-25-stop1.mp4,4,DRR time on the tower,13,00:00:13.00,00:39:45.00,https://www.youtube.com/watch?v=A0c6vEDiPwc&t=2385s,25,Red Bull Ring,2,1,Traffic
+clips/RBR-R2-16-stop1.mp4,1,Find #16 on the left,6,00:00:06.00,00:33:52.00,https://www.youtube.com/watch?v=A0c6vEDiPwc&t=2032s,16,Red Bull Ring,2,1,Traffic
+clips/RBR-R2-16-stop1.mp4,2,Late work at the car,9.3,00:00:09.30,00:33:55.30,https://www.youtube.com/watch?v=A0c6vEDiPwc&t=2035s,16,Red Bull Ring,2,1,Traffic
+clips/RBR-R2-16-stop1.mp4,3,Forward motion,12,00:00:12.00,00:33:58.00,https://www.youtube.com/watch?v=A0c6vEDiPwc&t=2038s,16,Red Bull Ring,2,1,Traffic
+clips/RBR-R2-16-stop1.mp4,4,GLO time on the tower,14,00:00:14.00,00:34:00.00,https://www.youtube.com/watch?v=A0c6vEDiPwc&t=2040s,16,Red Bull Ring,2,1,Traffic
+clips/ZAN-R1-25.mp4,1,Right rear in view,3.9,00:00:03.90,00:43:45.90,https://www.youtube.com/watch?v=JkwB-3eHKQE&t=2625s,25,Zandvoort,1,1,Reference
+clips/ZAN-R1-25.mp4,2,Movement to the front,6.8,00:00:06.80,00:43:48.80,https://www.youtube.com/watch?v=JkwB-3eHKQE&t=2628s,25,Zandvoort,1,1,Reference
+clips/ZAN-R1-25.mp4,3,Right front in view,7.8,00:00:07.80,00:43:49.80,https://www.youtube.com/watch?v=JkwB-3eHKQE&t=2629s,25,Zandvoort,1,1,Reference
+clips/NOR-R2-25-stop1.mp4,1,Crew at right rear,5.7,00:00:05.70,01:10:20.70,https://www.youtube.com/watch?v=wyOFWYWqIOk&t=4220s,25,Norisring,2,1,Reference
+clips/NOR-R2-25-stop1.mp4,2,Moving forward,9,00:00:09.00,01:10:24.00,https://www.youtube.com/watch?v=wyOFWYWqIOk&t=4224s,25,Norisring,2,1,Reference
+clips/NOR-R2-25-stop1.mp4,3,Front change,11,00:00:11.00,01:10:26.00,https://www.youtube.com/watch?v=wyOFWYWqIOk&t=4226s,25,Norisring,2,1,Reference
+clips/NOR-R2-25-stop1.mp4,4,Departure,14.6,00:00:14.60,01:10:29.60,https://www.youtube.com/watch?v=wyOFWYWqIOk&t=4229s,25,Norisring,2,1,Reference
+clips/OSC-R2-25-stop1.mp4,1,Arrival,4,00:00:04.00,00:35:00.00,https://www.youtube.com/watch?v=Jn2qFNSgMZU&t=2100s,25,Oschersleben,2,1,Reference
+clips/OSC-R2-25-stop1.mp4,2,Left rear,6,00:00:06.00,00:35:02.00,https://www.youtube.com/watch?v=Jn2qFNSgMZU&t=2102s,25,Oschersleben,2,1,Reference
+clips/OSC-R2-25-stop1.mp4,3,Hose path from behind,8,00:00:08.00,00:35:04.00,https://www.youtube.com/watch?v=Jn2qFNSgMZU&t=2104s,25,Oschersleben,2,1,Reference
+clips/OSC-R2-25-stop1.mp4,4,Car moving,12.9,00:00:12.90,00:35:08.90,https://www.youtube.com/watch?v=Jn2qFNSgMZU&t=2108s,25,Oschersleben,2,1,Reference
+clips/OSC-R2-25-stop2.mp4,1,Wide view of the box,2.6,00:00:02.60,01:01:40.60,https://www.youtube.com/watch?v=Jn2qFNSgMZU&t=3700s,25,Oschersleben,2,2,Traffic
+clips/OSC-R2-25-stop2.mp4,2,TV clock · 5.5 s,6.9,00:00:06.90,01:01:44.90,https://www.youtube.com/watch?v=Jn2qFNSgMZU&t=3704s,25,Oschersleben,2,2,Traffic
+clips/OSC-R2-25-stop2.mp4,3,TV clock · 6.5 s,7.9,00:00:07.90,01:01:45.90,https://www.youtube.com/watch?v=Jn2qFNSgMZU&t=3705s,25,Oschersleben,2,2,Traffic
+clips/OSC-R2-25-stop2.mp4,4,TV clock · 7.5 s,8.9,00:00:08.90,01:01:46.90,https://www.youtube.com/watch?v=Jn2qFNSgMZU&t=3706s,25,Oschersleben,2,2,Traffic
+clips/OSC-R2-25-stop2.mp4,5,Clock still at 7.5 s,10.1,00:00:10.10,01:01:48.10,https://www.youtube.com/watch?v=Jn2qFNSgMZU&t=3708s,25,Oschersleben,2,2,Traffic
+clips/OSC-R2-16-stop2.mp4,1,Arrival,3,00:00:03.00,01:03:03.00,https://www.youtube.com/watch?v=Jn2qFNSgMZU&t=3783s,16,Oschersleben,2,2,Traffic
+clips/OSC-R2-16-stop2.mp4,2,TV clock · 5.5 s,9.4,00:00:09.40,01:03:09.40,https://www.youtube.com/watch?v=Jn2qFNSgMZU&t=3789s,16,Oschersleben,2,2,Traffic
+clips/OSC-R2-16-stop2.mp4,3,TV clock · 6.5 s,10.4,00:00:10.40,01:03:10.40,https://www.youtube.com/watch?v=Jn2qFNSgMZU&t=3790s,16,Oschersleben,2,2,Traffic
+clips/OSC-R2-16-stop2.mp4,4,Left front · 7.5 s,11.4,00:00:11.40,01:03:11.40,https://www.youtube.com/watch?v=Jn2qFNSgMZU&t=3791s,16,Oschersleben,2,2,Traffic
+clips/OSC-R2-16-stop2.mp4,5,TV clock · 8.7 s,12.6,00:00:12.60,01:03:12.60,https://www.youtube.com/watch?v=Jn2qFNSgMZU&t=3792s,16,Oschersleben,2,2,Traffic
+clips/OSC-R2-16-stop2.mp4,6,Glock follows out,15.2,00:00:15.20,01:03:15.20,https://www.youtube.com/watch?v=Jn2qFNSgMZU&t=3795s,16,Oschersleben,2,2,Traffic
+clips/SAC-R2-25-stop2.mp4,1,Front-on view,3,00:00:03.00,01:15:51.00,https://www.youtube.com/watch?v=6ZaHRP2BHd8&t=4551s,25,Sachsenring,2,2,Reference
+clips/SAC-R2-25-stop2.mp4,2,Both sides in view,5,00:00:05.00,01:15:53.00,https://www.youtube.com/watch?v=6ZaHRP2BHd8&t=4553s,25,Sachsenring,2,2,Reference
+clips/SAC-R2-25-stop2.mp4,3,Car comes down,7.8,00:00:07.80,01:15:55.80,https://www.youtube.com/watch?v=6ZaHRP2BHd8&t=4555s,25,Sachsenring,2,2,Reference
+clips/SAC-R2-25-stop2.mp4,4,Departure,9,00:00:09.00,01:15:57.00,https://www.youtube.com/watch?v=6ZaHRP2BHd8&t=4557s,25,Sachsenring,2,2,Reference
