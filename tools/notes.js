@@ -17,7 +17,7 @@ const notes={
  title:'Loose wheel reported at Turn 1',short:'Turn 1 & radio',tag:'Incident',
  view:'The gun reaches the right front about 5.7 s after standstill. The live feed cuts away just before departure. Smoke appears under braking, #25 enters the gravel and Dörr reports a loose tyre on the radio.',
  limit:'Race reporting identifies the right-front wheel. Video cannot confirm nut seating, torque or what the release controller saw. Use the replay for departure.',
- check:'Align gun status, completion calls, jack pressure and release command to one clock. Preserve any disagreement between signals.',
+ check:'Align visible gun contact, completion calls, authorised jack pressure data if available and release command to one clock. For the lift, watch the nose from 13.3 to 13.6 s.',
  cues:[[12.5,'Estimated standstill'],[18.2,'Gun reaches right front'],[20.7,'Last work in live view'],[24.7,'TV clock holds at 8.9 s'],[46.6,'Braking into Turn 1'],[51.8,'Driver radio · play with sound']],
  sources:['wheel'],related:'NUR-R2-25-replay'},
 'NUR-R2-25-replay':{
@@ -30,7 +30,7 @@ const notes={
 'ZAN-R2-16-stop2':{
  title:'21.9 seconds in the box',short:'Gun replacement',tag:'Delay',
  view:'Glock’s clock starts while the director follows other cars. The picture returns about 16 s into the stop. A mechanic is working at the right front. The nose drops and the car moves away.',
- limit:'The team reported a broken wheel gun and a replacement. The failure and handover happen outside the visible sequence. The last corner on screen does not identify which gun failed.',
+ limit:'The team reported a broken wheel gun and a replacement. The failure and change happen outside the visible sequence. The last corner on screen does not identify which gun failed.',
  check:'Reconstruct the initial call, spare arrival, renewed work and recheck from pit audio and equipment records. Compare with #16’s 9.5 s first stop.',
  cues:[[1.4,'GLO clock starts'],[17.4,'Camera returns to #16'],[19.7,'Right front in view'],[22.9,'Nose drops'],[24.7,'Car rolls'],[25.3,'Clock holds at 21.9 s']],
  sources:['gun']},
